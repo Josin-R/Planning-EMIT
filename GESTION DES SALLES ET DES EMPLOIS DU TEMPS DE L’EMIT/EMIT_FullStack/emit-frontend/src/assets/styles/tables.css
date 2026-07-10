@@ -1,0 +1,128 @@
+/* Tables communes */
+.table-responsive {
+    overflow-x: auto;
+}
+
+.edt-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.7rem;
+}
+
+.edt-table th {
+    background: #f7fafc;
+    padding: var(--spacing-md) 6px;
+    text-align: center;
+    border: 1px solid var(--border-color);
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.edt-table th.today-column {
+    background: var(--primary-color);
+    color: var(--text-white);
+}
+
+.edt-table th small {
+    font-size: 0.6rem;
+    font-weight: normal;
+}
+
+.time-column {
+    min-width: 80px;
+}
+
+.edt-table td {
+    border: 1px solid var(--border-color);
+    vertical-align: top;
+    padding: var(--spacing-sm);
+    min-width: 140px;
+}
+
+.heure-cell {
+    background: #f7fafc;
+    text-align: center;
+    font-weight: 500;
+    color: #4a5568;
+}
+
+/* Cellule de cours */
+.cours-cell {
+    padding: var(--spacing-sm);
+    transition: all var(--transition-fast);
+}
+
+.cours-cell:hover {
+    transform: scale(1.01);
+    box-shadow: var(--shadow-sm);
+}
+
+.cours-content {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.cours-code {
+    font-size: 0.7rem;
+    font-weight: bold;
+    color: var(--text-white);
+    background: var(--primary-color);
+    padding: 2px 8px;
+    border-radius: 4px;
+    display: inline-block;
+    width: fit-content;
+}
+
+.cours-nom {
+    font-weight: bold;
+    font-size: 0.75rem;
+    color: var(--text-dark);
+}
+
+.cours-horaire {
+    font-size: 0.65rem;
+    color: var(--text-gray);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.cours-infos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    font-size: 0.65rem;
+}
+
+.cours-salle, .cours-enseignant {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: var(--text-gray);
+}
+
+.cours-groupe {
+    font-size: 0.65rem;
+    color: #e53e3e;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-weight: 500;
+}
+
+/* Cellule libre */
+.libre-cell {
+    background: #fafafa;
+    text-align: center;
+    vertical-align: middle;
+    color: #cbd5e0;
+}
+
+.libre-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.65rem;
+}
