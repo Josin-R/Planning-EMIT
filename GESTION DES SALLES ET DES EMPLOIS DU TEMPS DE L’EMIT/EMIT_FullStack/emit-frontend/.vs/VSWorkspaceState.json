@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\public",
+    "\\src",
+    "\\src\\assets",
+    "\\src\\assets\\images",
+    "\\src\\components",
+    "\\src\\components\\Common",
+    "\\src\\components\\Layout",
+    "\\src\\context",
+    "\\src\\pages"
+  ],
+  "SelectedNode": "\\src\\pages\\Auth",
+  "PreviewInSolutionExplorer": false
+}
