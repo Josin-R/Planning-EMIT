@@ -1,0 +1,98 @@
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 280px;
+    height: 100vh;
+    background: linear-gradient(180deg, #1a1a2e 0%, #0f0f1a 100%);
+    border-right: 1px solid rgba(67, 97, 238, 0.3);
+    z-index: 1000;
+    transition: all 0.3s ease;
+    overflow-y: auto;
+}
+
+    .sidebar.closed {
+        transform: translateX(-100%);
+    }
+
+.sidebar-header {
+    padding: 25px 20px;
+    border-bottom: 1px solid #2a2a3a;
+    text-align: center;
+}
+
+    .sidebar-header h2 {
+        color: #4361ee;
+        font-weight: 700;
+        font-size: 1.6rem;
+        margin: 0;
+    }
+
+        .sidebar-header h2 svg {
+            margin-right: 8px;
+        }
+
+    .sidebar-header p {
+        color: #a0a0b0;
+        font-size: 0.75rem;
+        margin-top: 5px;
+    }
+
+.sidebar-menu {
+    padding: 20px 0;
+}
+
+.menu-category {
+    padding: 15px 25px 8px;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    color: #a0a0b0;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 25px;
+    color: #a0a0b0;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    border-left: 3px solid transparent;
+    cursor: pointer;
+}
+
+    .menu-item:hover, .menu-item.active {
+        background: rgba(67, 97, 238, 0.1);
+        color: #4361ee;
+        border-left-color: #4361ee;
+    }
+
+    .menu-item i {
+        width: 24px;
+        font-size: 1.1rem;
+        display: flex;
+        align-items: center;
+    }
+
+    .menu-item .badge {
+        margin-left: auto;
+        background: rgba(244, 67, 54, 0.2);
+        color: #f44336;
+        font-size: 0.7rem;
+        padding: 2px 8px;
+        border-radius: 20px;
+    }
+
+    .menu-item.logout {
+        margin-top: 20px;
+        border-top: 1px solid #2a2a3a;
+        color: #f44336;
+    }
+
+        .menu-item.logout:hover {
+            background: rgba(244, 67, 54, 0.1);
+            color: #f44336;
+        }

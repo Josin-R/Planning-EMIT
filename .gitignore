@@ -1,0 +1,11 @@
+
+# .NET build artifacts
+bin/
+obj/
+.vs/
+
+# Node / React
+node_modules/
+.env
+**/obj/
+**/bin/

@@ -1,0 +1,145 @@
+/* ============================================
+   EMIT - Variables CSS — Palette Logo Officielle
+   Bleu marine : #0D1B4B | Bleu ciel : #89C4E1
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #F0F6FC;
+}
+
+:root {
+    /* === Couleurs EMIT Logo === */
+    --emit-navy:       #0D1B4B;   /* bleu marine foncé (lettre "e") */
+    --emit-navy-dark:  #081236;   /* marine encore plus foncé */
+    --emit-navy-light: #1A3060;   /* marine clair */
+    --emit-sky:        #89C4E1;   /* bleu ciel (toque) */
+    --emit-sky-dark:   #5aaacf;   /* bleu ciel foncé */
+    --emit-sky-light:  #b8dff0;   /* bleu ciel très clair */
+    --emit-blue-mid:   #4A90D9;   /* bleu intermédiaire */
+
+    /* === Palette sémantique === */
+    --primary:         var(--emit-navy);
+    --primary-dark:    var(--emit-navy-dark);
+    --primary-light:   var(--emit-navy-light);
+    --accent:          var(--emit-sky);
+    --accent-dark:     var(--emit-sky-dark);
+    --accent-light:    var(--emit-sky-light);
+
+    /* === Fond & texte === */
+    --bg-page:         #F0F6FC;
+    --bg-card:         #FFFFFF;
+    --bg-sidebar:      var(--emit-navy);
+    --text-primary:    #0D1B4B;
+    --text-secondary:  #4A6080;
+    --text-muted:      #7A9BBD;
+    --text-white:      #FFFFFF;
+    --border:          #C8DFF0;
+    --border-light:    #E8F2FA;
+
+    /* === États === */
+    --success:         #22c55e;
+    --warning:         #f59e0b;
+    --danger:          #ef4444;
+    --info:            var(--emit-sky);
+
+    /* === Gradients === */
+    --gradient-sidebar: linear-gradient(180deg, #0D1B4B 0%, #1A3060 100%);
+    --gradient-hero:    linear-gradient(135deg, #0D1B4B 0%, #1A3060 60%, #2A4A80 100%);
+    --gradient-btn:     linear-gradient(135deg, #0D1B4B 0%, #1A3060 100%);
+    --gradient-accent:  linear-gradient(135deg, #89C4E1 0%, #5aaacf 100%);
+    --gradient-card:    linear-gradient(135deg, #F0F6FC 0%, #E0EEF8 100%);
+
+    /* === Ombres === */
+    --shadow-sm:    0 2px 8px rgba(13,27,75,0.08);
+    --shadow-md:    0 8px 24px rgba(13,27,75,0.12);
+    --shadow-lg:    0 20px 48px rgba(13,27,75,0.18);
+    --shadow-glow:  0 0 20px rgba(137,196,225,0.3);
+
+    /* === Radius === */
+    --radius-sm:  8px;
+    --radius-md:  12px;
+    --radius-lg:  20px;
+    --radius-xl:  28px;
+
+    /* === Transitions === */
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ============================================
+   SCROLLBAR
+   ============================================ */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--border-light);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--emit-sky);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--emit-sky-dark);
+}
+
+/* ============================================
+   SELECTION
+   ============================================ */
+::selection {
+    background: rgba(137, 196, 225, 0.3);
+    color: var(--emit-navy);
+}
+
+/* ============================================
+   ANIMATIONS GLOBALES
+   ============================================ */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+@keyframes slideInLeft {
+    from { opacity: 0; transform: translateX(-24px); }
+    to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50%       { opacity: 0.5; }
+}
+
+@keyframes shimmer {
+    0%   { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+}
+
+.fade-in-up { animation: fadeInUp 0.5s ease-out both; }
+.fade-in    { animation: fadeIn 0.4s ease-out both; }
+.pulse      { animation: pulse 2s infinite; }
+
+/* ============================================
+   RESPONSIVE BREAKPOINTS — UTILITAIRES
+   ============================================ */
+@media (max-width: 480px) {
+    :root { --radius-lg: 14px; --radius-xl: 18px; }
+}

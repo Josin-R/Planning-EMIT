@@ -1,0 +1,73 @@
+/* Media queries */
+@media (max-width: 1200px) {
+    .edt-container {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 992px) {
+    .stats-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .edt-container {
+        padding: 10px;
+    }
+    
+    .edt-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    .filters-bar {
+        flex-direction: column;
+    }
+    
+    .filter-group select,
+    .filter-group input {
+        width: 100%;
+    }
+    
+    .week-navigation {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .stats-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .cours-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .edt-table {
+        font-size: 0.6rem;
+    }
+    
+    .heure-cell {
+        width: 60px;
+    }
+    
+    .cours-nom {
+        font-size: 0.65rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .edt-table td,
+    .edt-table th {
+        padding: 4px;
+    }
+    
+    .cours-code {
+        font-size: 0.6rem;
+    }
+    
+    .cours-nom {
+        font-size: 0.6rem;
+    }
+}
