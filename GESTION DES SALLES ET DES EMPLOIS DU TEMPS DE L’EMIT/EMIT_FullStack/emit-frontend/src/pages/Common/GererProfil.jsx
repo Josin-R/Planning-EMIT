@@ -464,7 +464,16 @@ const GererProfil = () => {
         const toastId = toast.loading('Sauvegarde du profil...');
 
         try {
-            const response = await authService.updateProfile(formData);
+            // Préparer les données à envoyer (inclure l'email)
+            const dataToSend = {
+                email: formData.email,
+                nom: formData.nom,
+                prenom: formData.prenom,
+                telephone: formData.telephone,
+                adresse: formData.adresse
+            };
+
+            const response = await authService.updateProfile(dataToSend);
 
             toast.dismiss(toastId);
 
@@ -553,15 +562,16 @@ const GererProfil = () => {
     };
 
     // ─── Rendu des champs ──────────────────────────────────────────────────
+    // ⚠️ MODIFICATION ICI : L'email n'est plus désactivé en mode édition
     const renderField = (label, name, type = 'text') => {
         const value = isEditing ? formData[name] : userData[name];
         const onChange = isEditing ? handleInputChange : null;
-        const isEmail = name === 'email';
         const isRole = name === 'role';
         const isStatut = name === 'statut';
         const isReference = name === 'referenceId';
 
-        const isDisabled = !isEditing || isEmail || isRole || isStatut || isReference;
+        // Seul le champ email est modifiable en mode édition
+        const isDisabled = !isEditing || isRole || isStatut || isReference;
 
         return (
             <div style={styles.formGroup}>
@@ -662,7 +672,7 @@ const GererProfil = () => {
                     <div style={styles.profileInfo}>
                         <h2 style={styles.profileName}>
                             {(() => {
-                                const fullName = `${userData.prenom || ''} ${userData.nom || ''}`.trim();
+                                const fullName = `${userData.nom || ''} ${userData.prenom || ''}`.trim();
                                 if (fullName) return fullName;
                                 if (userData.email) return userData.email.split('@')[0];
                                 return 'Utilisateur';
@@ -691,6 +701,7 @@ const GererProfil = () => {
                         Informations du compte
                     </h4>
                     <div style={styles.formGrid}>
+                        {/* ✅ L'email est maintenant modifiable en mode édition */}
                         {renderField('Email', 'email', 'email')}
                         {renderField('Rôle', 'role', 'text')}
                         {renderField('Statut', 'statut', 'text')}

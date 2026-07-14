@@ -1,0 +1,315 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|d:\\projet l3\\emit_fullstack\\emit_api\\emit_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|solutionrelative:emit_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|d:\\projet l3\\emit_fullstack\\emit_api\\emit_api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|solutionrelative:emit_api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|d:\\projet l3\\emit_fullstack\\emit_api\\emit_api\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|solutionrelative:emit_api\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|d:\\projet l3\\emit_fullstack\\emit_api\\emit_api\\controllers\\emploicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|solutionrelative:emit_api\\controllers\\emploicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Josin\\AppData\\Local\\Temp\\3zppamph..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|d:\\projet l3\\emit_fullstack\\emit_api\\emit_api\\models\\dtos\\prioritairesemainedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|solutionrelative:emit_api\\models\\dtos\\prioritairesemainedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|d:\\projet l3\\emit_fullstack\\emit_api\\emit_api\\models\\repositories\\emploidutempsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|solutionrelative:emit_api\\models\\repositories\\emploidutempsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|d:\\projet l3\\emit_fullstack\\emit_api\\emit_api\\models\\repositories\\sallerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|solutionrelative:emit_api\\models\\repositories\\sallerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|d:\\projet l3\\emit_fullstack\\emit_api\\emit_api\\models\\database\\examenareprogrammer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|solutionrelative:emit_api\\models\\database\\examenareprogrammer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|d:\\projet l3\\emit_fullstack\\emit_api\\emit_api\\models\\database\\periodeexclusion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|solutionrelative:emit_api\\models\\database\\periodeexclusion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|d:\\projet l3\\emit_fullstack\\emit_api\\emit_api\\models\\database\\emploidutemps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|solutionrelative:emit_api\\models\\database\\emploidutemps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|d:\\projet l3\\emit_fullstack\\emit_api\\emit_api\\models\\database\\salle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|solutionrelative:emit_api\\models\\database\\salle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|d:\\projet l3\\emit_fullstack\\emit_api\\emit_api\\controllers\\sallecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|solutionrelative:emit_api\\controllers\\sallecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|d:\\projet l3\\emit_fullstack\\emit_api\\emit_api\\models\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|solutionrelative:emit_api\\models\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|d:\\projet l3\\emit_fullstack\\emit_api\\emit_api\\models\\dtos\\salleupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|solutionrelative:emit_api\\models\\dtos\\salleupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|d:\\projet l3\\emit_fullstack\\emit_api\\emit_api\\models\\dtos\\sallecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA1DC27-5DBD-40BB-A978-7DA64D5DC41D}|EMIT_API\\EMIT_API.csproj|solutionrelative:emit_api\\models\\dtos\\sallecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Josin\\AppData\\Local\\Temp\\ie50zb2h..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Elie Samuel\\AppData\\Local\\Temp\\eddiiq2t..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "3zppamph..sql",
+              "DocumentMoniker": "C:\\Users\\Josin\\AppData\\Local\\Temp\\3zppamph..sql",
+              "ToolTip": "C:\\Users\\Josin\\AppData\\Local\\Temp\\3zppamph..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-07-12T11:54:04.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmploiDuTempsRepository.cs",
+              "DocumentMoniker": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Models\\Repositories\\EmploiDuTempsRepository.cs",
+              "RelativeDocumentMoniker": "EMIT_API\\Models\\Repositories\\EmploiDuTempsRepository.cs",
+              "ToolTip": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Models\\Repositories\\EmploiDuTempsRepository.cs",
+              "RelativeToolTip": "EMIT_API\\Models\\Repositories\\EmploiDuTempsRepository.cs",
+              "ViewState": "AgIAAOsCAAAAAAAAAAAmwAEDAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T14:20:11.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SalleRepository.cs",
+              "DocumentMoniker": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Models\\Repositories\\SalleRepository.cs",
+              "RelativeDocumentMoniker": "EMIT_API\\Models\\Repositories\\SalleRepository.cs",
+              "ToolTip": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Models\\Repositories\\SalleRepository.cs",
+              "RelativeToolTip": "EMIT_API\\Models\\Repositories\\SalleRepository.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAowHsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T14:10:04.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "EMIT_API\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "EMIT_API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAArwAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T12:01:41.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmploiController.cs",
+              "DocumentMoniker": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Controllers\\EmploiController.cs",
+              "RelativeDocumentMoniker": "EMIT_API\\Controllers\\EmploiController.cs",
+              "ToolTip": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Controllers\\EmploiController.cs",
+              "RelativeToolTip": "EMIT_API\\Controllers\\EmploiController.cs",
+              "ViewState": "AgIAAMYBAAAAAAAAAAAmwNwBAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T06:50:13.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "EMIT_API\\Services\\EmailService.cs",
+              "ToolTip": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Services\\EmailService.cs",
+              "RelativeToolTip": "EMIT_API\\Services\\EmailService.cs",
+              "ViewState": "AgIAAMwBAAAAAAAAAAAuwOQBAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T04:03:54.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PrioritaireSemaineDto.cs",
+              "DocumentMoniker": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Models\\DTOs\\PrioritaireSemaineDto.cs",
+              "RelativeDocumentMoniker": "EMIT_API\\Models\\DTOs\\PrioritaireSemaineDto.cs",
+              "ToolTip": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Models\\DTOs\\PrioritaireSemaineDto.cs",
+              "RelativeToolTip": "EMIT_API\\Models\\DTOs\\PrioritaireSemaineDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T12:22:22.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ExamenAReprogrammer.cs",
+              "DocumentMoniker": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Models\\Database\\ExamenAReprogrammer.cs",
+              "RelativeDocumentMoniker": "EMIT_API\\Models\\Database\\ExamenAReprogrammer.cs",
+              "ToolTip": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Models\\Database\\ExamenAReprogrammer.cs",
+              "RelativeToolTip": "EMIT_API\\Models\\Database\\ExamenAReprogrammer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T06:18:06.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PeriodeExclusion.cs",
+              "DocumentMoniker": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Models\\Database\\PeriodeExclusion.cs",
+              "RelativeDocumentMoniker": "EMIT_API\\Models\\Database\\PeriodeExclusion.cs",
+              "ToolTip": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Models\\Database\\PeriodeExclusion.cs",
+              "RelativeToolTip": "EMIT_API\\Models\\Database\\PeriodeExclusion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T06:16:25.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmploiDuTemps.cs",
+              "DocumentMoniker": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Models\\Database\\EmploiDuTemps.cs",
+              "RelativeDocumentMoniker": "EMIT_API\\Models\\Database\\EmploiDuTemps.cs",
+              "ToolTip": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Models\\Database\\EmploiDuTemps.cs",
+              "RelativeToolTip": "EMIT_API\\Models\\Database\\EmploiDuTemps.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwDYAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T14:20:41.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Salle.cs",
+              "DocumentMoniker": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Models\\Database\\Salle.cs",
+              "RelativeDocumentMoniker": "EMIT_API\\Models\\Database\\Salle.cs",
+              "ToolTip": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Models\\Database\\Salle.cs",
+              "RelativeToolTip": "EMIT_API\\Models\\Database\\Salle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T14:21:03.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SQLQuery1.sql",
+              "DocumentMoniker": "D:\\SQLQuery1.sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\SQLQuery1.sql",
+              "ToolTip": "D:\\SQLQuery1.sql",
+              "RelativeToolTip": "..\\..\\..\\SQLQuery1.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-07-12T04:59:16.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SalleUpdateDto.cs",
+              "DocumentMoniker": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Models\\DTOs\\SalleUpdateDto.cs",
+              "RelativeDocumentMoniker": "EMIT_API\\Models\\DTOs\\SalleUpdateDto.cs",
+              "ToolTip": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Models\\DTOs\\SalleUpdateDto.cs",
+              "RelativeToolTip": "EMIT_API\\Models\\DTOs\\SalleUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T14:19:37.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SalleCreateDto.cs",
+              "DocumentMoniker": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Models\\DTOs\\SalleCreateDto.cs",
+              "RelativeDocumentMoniker": "EMIT_API\\Models\\DTOs\\SalleCreateDto.cs",
+              "ToolTip": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Models\\DTOs\\SalleCreateDto.cs",
+              "RelativeToolTip": "EMIT_API\\Models\\DTOs\\SalleCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T14:19:18.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SalleController.cs",
+              "DocumentMoniker": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Controllers\\SalleController.cs",
+              "RelativeDocumentMoniker": "EMIT_API\\Controllers\\SalleController.cs",
+              "ToolTip": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Controllers\\SalleController.cs",
+              "RelativeToolTip": "EMIT_API\\Controllers\\SalleController.cs",
+              "ViewState": "AgIAAO0AAAAAAAAAAAAcwA4BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T14:06:25.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Models\\Repositories\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "EMIT_API\\Models\\Repositories\\BaseRepository.cs",
+              "ToolTip": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\Models\\Repositories\\BaseRepository.cs",
+              "RelativeToolTip": "EMIT_API\\Models\\Repositories\\BaseRepository.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAAwGMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T14:21:15.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ie50zb2h..sql",
+              "DocumentMoniker": "C:\\Users\\Josin\\AppData\\Local\\Temp\\ie50zb2h..sql",
+              "ToolTip": "C:\\Users\\Josin\\AppData\\Local\\Temp\\ie50zb2h..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-07-11T14:07:58.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\appsettings.json",
+              "RelativeDocumentMoniker": "EMIT_API\\appsettings.json",
+              "ToolTip": "D:\\Projet L3\\EMIT_FullStack\\EMIT_API\\EMIT_API\\appsettings.json",
+              "RelativeToolTip": "EMIT_API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-11T12:32:04.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "eddiiq2t..sql",
+              "DocumentMoniker": "C:\\Users\\Elie Samuel\\AppData\\Local\\Temp\\eddiiq2t..sql",
+              "ToolTip": "C:\\Users\\Elie Samuel\\AppData\\Local\\Temp\\eddiiq2t..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-07-04T13:31:09.745Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

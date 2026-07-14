@@ -8,11 +8,11 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.IdentityModel.Tokens;
 using System;
 using System.ComponentModel.DataAnnotations;
-using System.Data.SqlClient;
 using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 using System.Security.Cryptography;
 using System.Text;
+using System.Threading.Tasks;
 
 namespace EMIT_API.Controllers
 {
@@ -33,7 +33,11 @@ namespace EMIT_API.Controllers
             _emailService = new EmailService(configuration);
         }
 
-        // POST: api/Auth/login
+        // ======================== LOGIN ========================
+
+        /// <summary>
+        /// Authentification d'un utilisateur
+        /// </summary>
         [HttpPost("login")]
         [AllowAnonymous]
         public IActionResult Login([FromBody] LoginDto loginDto)
@@ -51,7 +55,7 @@ namespace EMIT_API.Controllers
                     return Ok(new { success = false, message = "Email ou mot de passe incorrect" });
                 }
 
-                // Vérification du mot de passe - Support à la fois hashé et clair
+                // Vérification du mot de passe
                 bool passwordValid = false;
 
                 // Vérifier si c'est un hash SHA256
@@ -126,9 +130,13 @@ namespace EMIT_API.Controllers
             }
         }
 
-        // POST: api/Auth/register
+        // ======================== REGISTER (Direct) ========================
+
+        /// <summary>
+        /// Inscription directe d'un utilisateur (admin seulement)
+        /// </summary>
         [HttpPost("register")]
-        [AllowAnonymous]
+        [Authorize(Roles = "admin")]
         public IActionResult Register([FromBody] RegisterDto registerDto)
         {
             try
@@ -186,7 +194,296 @@ namespace EMIT_API.Controllers
             }
         }
 
-        // GET: api/Auth/me
+        // ======================== REGISTER DEMANDE (Enseignant) ========================
+
+        /// <summary>
+        /// Inscription d'un enseignant - crée une demande en attente de validation par la scolarité
+        /// </summary>
+        [HttpPost("register-demande")]
+        [AllowAnonymous]
+        public async Task<IActionResult> RegisterDemande([FromBody] EnseignantRegisterDto dto)
+        {
+            try
+            {
+                if (dto == null)
+                    return Ok(new { success = false, message = "Données invalides" });
+
+                if (string.IsNullOrEmpty(dto.Email))
+                    return Ok(new { success = false, message = "Email requis" });
+
+                if (string.IsNullOrEmpty(dto.Nom) || string.IsNullOrEmpty(dto.Prenom))
+                    return Ok(new { success = false, message = "Nom et prénom requis" });
+
+                if (string.IsNullOrEmpty(dto.MotDePasse) || dto.MotDePasse.Length < 6)
+                    return Ok(new { success = false, message = "Le mot de passe doit contenir au moins 6 caractères" });
+
+                if (!IsValidEmail(dto.Email))
+                    return Ok(new { success = false, message = "Format d'email invalide" });
+
+                // Vérifier si l'utilisateur existe déjà dans la table Utilisateurs
+                if (_utilisateurRepo.EmailExists(dto.Email))
+                    return Ok(new { success = false, message = "Un utilisateur avec cet email existe déjà" });
+
+                // Vérifier si une demande est déjà en cours pour cet email
+                var demandeRepo = new DemandeCompteRepository(_configuration);
+                if (demandeRepo.HasPendingDemande(dto.Email))
+                {
+                    return Ok(new { success = false, message = "Une demande d'inscription pour cet email est déjà en attente de traitement" });
+                }
+
+                // Trouver ou créer l'enseignant correspondant
+                var enseignant = _enseignantRepo.GetByEmail(dto.Email);
+                int enseignantId = 0;
+
+                if (enseignant == null)
+                {
+                    var newEnseignant = new Enseignant
+                    {
+                        Titre = dto.Titre ?? "Mr",
+                        Nom = dto.Nom.Trim(),
+                        Prenom = dto.Prenom.Trim(),
+                        NomAppel = dto.NomAppel?.Trim() ?? dto.Prenom.Trim(),
+                        Email = dto.Email.Trim().ToLower(),
+                        Telephone = dto.Telephone?.Trim() ?? ""
+                    };
+                    enseignantId = _enseignantRepo.Add(newEnseignant);
+                    if (enseignantId <= 0)
+                    {
+                        return Ok(new { success = false, message = "Erreur lors de la création de la fiche enseignant" });
+                    }
+                }
+                else
+                {
+                    enseignantId = enseignant.Id;
+
+                    var userExist = _utilisateurRepo.GetByEmail(dto.Email);
+                    if (userExist != null)
+                    {
+                        return Ok(new { success = false, message = "Cet enseignant possède déjà un compte actif" });
+                    }
+                }
+
+                // Hacher le mot de passe pour la demande
+                string hashedPassword = PasswordHelper.HashPassword(dto.MotDePasse);
+
+                var demande = new DemandeCompte
+                {
+                    EnseignantId = enseignantId,
+                    Email = dto.Email.Trim().ToLower(),
+                    MotDePasseHash = hashedPassword,
+                    Statut = "en_attente",
+                    DateDemande = DateTime.Now
+                };
+
+                int demandeId = demandeRepo.Add(demande);
+                if (demandeId > 0)
+                {
+                    // ─── ENVOI EMAIL À L'ENSEIGNANT ──────────────────────────────────
+                    var appUrl = _configuration["AppUrl"] ?? "http://localhost:3000";
+                    string userName = $"{dto.Prenom.Trim()} {dto.Nom.Trim()}";
+
+                    await _emailService.SendRegistrationPendingEmailAsync(
+                        dto.Email.Trim().ToLower(),
+                        userName,
+                        appUrl
+                    );
+
+                    Console.WriteLine($"✅ Demande d'inscription créée avec ID: {demandeId} pour {dto.Email}");
+
+                    return Ok(new
+                    {
+                        success = true,
+                        message = "Demande d'inscription envoyée avec succès. Vous recevrez un email de confirmation une fois votre compte validé par la scolarité.",
+                        data = new { demandeId, enseignantId }
+                    });
+                }
+
+                return Ok(new { success = false, message = "Erreur lors de l'envoi de la demande" });
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"❌ Erreur register-demande: {ex.Message}");
+                Console.WriteLine($"StackTrace: {ex.StackTrace}");
+                return StatusCode(500, new { success = false, message = ex.Message });
+            }
+        }
+
+        // ======================== DEMANDES EN ATTENTE ========================
+
+        /// <summary>
+        /// Récupère toutes les demandes en attente (Scolarité)
+        /// </summary>
+        [HttpGet("demandes-en-attente")]
+        [Authorize(Roles = "scolarite,admin")]
+        public IActionResult GetDemandesEnAttente()
+        {
+            try
+            {
+                var demandeRepo = new DemandeCompteRepository(_configuration);
+                var demandes = demandeRepo.GetDemandesEnAttente();
+
+                return Ok(new
+                {
+                    success = true,
+                    data = demandes,
+                    count = demandes.Count,
+                    message = "Demandes en attente récupérées"
+                });
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"❌ Erreur demandes-en-attente: {ex.Message}");
+                return StatusCode(500, new { success = false, message = ex.Message });
+            }
+        }
+
+        /// <summary>
+        /// Récupère les demandes traitées (Scolarité)
+        /// </summary>
+        [HttpGet("demandes-traitees")]
+        [Authorize(Roles = "scolarite,admin")]
+        public IActionResult GetDemandesTraitees()
+        {
+            try
+            {
+                var demandeRepo = new DemandeCompteRepository(_configuration);
+                var demandes = demandeRepo.GetDemandesTraitees();
+
+                return Ok(new
+                {
+                    success = true,
+                    data = demandes,
+                    count = demandes.Count,
+                    message = "Demandes traitées récupérées"
+                });
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"❌ Erreur demandes-traitees: {ex.Message}");
+                return StatusCode(500, new { success = false, message = ex.Message });
+            }
+        }
+
+        // ======================== TRAITER DEMANDE ========================
+
+        /// <summary>
+        /// Traite une demande (accepter ou refuser) - Scolarité
+        /// </summary>
+        [HttpPost("traiter-demande")]
+        [Authorize(Roles = "scolarite,admin")]
+        public async Task<IActionResult> TraiterDemande([FromBody] TraiterDemandeDto dto)
+        {
+            try
+            {
+                if (dto == null)
+                    return Ok(new { success = false, message = "Données invalides" });
+
+                if (dto.Action != "accepter" && dto.Action != "refuser")
+                    return Ok(new { success = false, message = "Action non reconnue (accepter/refuser)" });
+
+                var demandeRepo = new DemandeCompteRepository(_configuration);
+                var demande = demandeRepo.GetById(dto.DemandeId);
+
+                if (demande == null)
+                    return Ok(new { success = false, message = "Demande non trouvée" });
+
+                if (demande.Statut != "en_attente")
+                    return Ok(new { success = false, message = "Cette demande a déjà été traitée" });
+
+                // Récupérer l'utilisateur connecté
+                var userIdClaim = User.FindFirst(ClaimTypes.NameIdentifier)?.Value;
+                int? traitePar = !string.IsNullOrEmpty(userIdClaim) ? int.Parse(userIdClaim) : null;
+
+                // Récupérer l'enseignant pour l'email
+                var enseignant = _enseignantRepo.GetById(demande.EnseignantId);
+                string userName = enseignant != null ? $"{enseignant.Prenom} {enseignant.Nom}" : "utilisateur";
+                var appUrl = _configuration["AppUrl"] ?? "http://localhost:3000";
+
+                if (dto.Action == "accepter")
+                {
+                    // Vérifier si l'utilisateur existe déjà
+                    if (_utilisateurRepo.EmailExists(demande.Email))
+                    {
+                        return Ok(new { success = false, message = "Un utilisateur avec cet email existe déjà" });
+                    }
+
+                    // Créer l'utilisateur
+                    var newUser = new Utilisateur
+                    {
+                        Email = demande.Email,
+                        MotDePasse = demande.MotDePasseHash,
+                        Role = "enseignant",
+                        Statut = "actif",
+                        ReferenceId = demande.EnseignantId,
+                        CreatedAt = DateTime.Now,
+                        UpdatedAt = DateTime.Now
+                    };
+
+                    int userId = _utilisateurRepo.Add(newUser);
+                    if (userId <= 0)
+                    {
+                        return Ok(new { success = false, message = "Erreur lors de la création du compte utilisateur" });
+                    }
+
+                    // Mettre à jour le statut de la demande
+                    demandeRepo.UpdateStatut(dto.DemandeId, "accepté", dto.Commentaire, traitePar);
+
+                    // ─── ENVOI EMAIL D'ACCEPTATION ──────────────────────────────────
+                    await _emailService.SendRegistrationApprovedEmailAsync(
+                        demande.Email,
+                        userName,
+                        appUrl
+                    );
+
+                    Console.WriteLine($"✅ Demande {dto.DemandeId} acceptée pour {demande.Email}");
+
+                    return Ok(new
+                    {
+                        success = true,
+                        message = "Demande acceptée et compte utilisateur créé avec succès. Un email de confirmation a été envoyé à l'enseignant.",
+                        data = new { userId, enseignantId = demande.EnseignantId }
+                    });
+                }
+                else // refuser
+                {
+                    if (string.IsNullOrEmpty(dto.Commentaire))
+                    {
+                        return Ok(new { success = false, message = "Un commentaire est requis pour justifier un refus" });
+                    }
+
+                    // Mettre à jour le statut de la demande
+                    demandeRepo.UpdateStatut(dto.DemandeId, "refusé", dto.Commentaire, traitePar);
+
+                    // ─── ENVOI EMAIL DE REFUS ──────────────────────────────────────
+                    await _emailService.SendRegistrationRejectedEmailAsync(
+                        demande.Email,
+                        userName,
+                        dto.Commentaire,
+                        appUrl
+                    );
+
+                    Console.WriteLine($"❌ Demande {dto.DemandeId} refusée pour {demande.Email}");
+
+                    return Ok(new
+                    {
+                        success = true,
+                        message = "Demande d'inscription refusée. Un email a été envoyé à l'enseignant pour l'informer."
+                    });
+                }
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"❌ Erreur traiter-demande: {ex.Message}");
+                Console.WriteLine($"StackTrace: {ex.StackTrace}");
+                return StatusCode(500, new { success = false, message = ex.Message });
+            }
+        }
+
+        // ======================== GET CURRENT USER ========================
+
+        /// <summary>
+        /// Récupère les informations de l'utilisateur connecté
+        /// </summary>
         [HttpGet("me")]
         [Authorize]
         public IActionResult GetCurrentUser()
@@ -234,196 +531,11 @@ namespace EMIT_API.Controllers
             }
         }
 
-        // POST: api/Auth/register-demande
-        [HttpPost("register-demande")]
-        [AllowAnonymous]
-        public IActionResult RegisterDemande([FromBody] EnseignantRegisterDto dto)
-        {
-            try
-            {
-                if (dto == null)
-                    return Ok(new { success = false, message = "Données invalides" });
-
-                if (string.IsNullOrEmpty(dto.Email))
-                    return Ok(new { success = false, message = "Email requis" });
-
-                if (string.IsNullOrEmpty(dto.Nom) || string.IsNullOrEmpty(dto.Prenom))
-                    return Ok(new { success = false, message = "Nom et prénom requis" });
-
-                // Vérifier si l'utilisateur existe déjà dans la table Utilisateurs
-                if (_utilisateurRepo.EmailExists(dto.Email))
-                    return Ok(new { success = false, message = "Un utilisateur avec cet email existe déjà" });
-
-                // Vérifier si une demande est déjà en cours pour cet email
-                var demandeRepo = new DemandeCompteRepository(_configuration);
-                if (demandeRepo.HasPendingDemande(dto.Email))
-                {
-                    return Ok(new { success = false, message = "Une demande d'inscription pour cet email est déjà en attente de traitement" });
-                }
-
-                // Trouver ou créer l'enseignant correspondant
-                var enseignant = _enseignantRepo.GetByEmail(dto.Email);
-                int enseignantId = 0;
-                if (enseignant == null)
-                {
-                    var newEnseignant = new Enseignant
-                    {
-                        Titre = dto.Titre ?? "Mr",
-                        Nom = dto.Nom,
-                        Prenom = dto.Prenom,
-                        NomAppel = dto.NomAppel ?? dto.Prenom,
-                        Email = dto.Email,
-                        Telephone = dto.Telephone ?? ""
-                    };
-                    enseignantId = _enseignantRepo.Add(newEnseignant);
-                    if (enseignantId <= 0)
-                    {
-                        return Ok(new { success = false, message = "Erreur lors de la création de la fiche enseignant" });
-                    }
-                }
-                else
-                {
-                    enseignantId = enseignant.Id;
-
-                    var userExist = _utilisateurRepo.GetByEmail(dto.Email);
-                    if (userExist != null)
-                    {
-                        return Ok(new { success = false, message = "Cet enseignant possède déjà un compte actif" });
-                    }
-                }
-
-                // Hacher le mot de passe pour la demande
-                string hashedPassword = PasswordHelper.HashPassword(dto.MotDePasse ?? "123456");
-
-                var demande = new DemandeCompte
-                {
-                    EnseignantId = enseignantId,
-                    Email = dto.Email,
-                    MotDePasseHash = hashedPassword
-                };
-
-                int demandeId = demandeRepo.Add(demande);
-                if (demandeId > 0)
-                {
-                    return Ok(new { success = true, message = "Demande d'inscription envoyée avec succès et en attente de validation" });
-                }
-
-                return Ok(new { success = false, message = "Erreur lors de l'envoi de la demande" });
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine($"Erreur register-demande: {ex.Message}");
-                return StatusCode(500, new { success = false, message = ex.Message });
-            }
-        }
-
-        // GET: api/Auth/demandes-en-attente
-        [HttpGet("demandes-en-attente")]
-        [Authorize(Roles = "scolarite")]
-        public IActionResult GetDemandesEnAttente()
-        {
-            try
-            {
-                var demandeRepo = new DemandeCompteRepository(_configuration);
-                var demandes = demandeRepo.GetDemandesEnAttente();
-                return Ok(new { success = true, data = demandes });
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine($"Erreur demandes-en-attente: {ex.Message}");
-                return StatusCode(500, new { success = false, message = ex.Message });
-            }
-        }
-
-        // GET: api/Auth/demandes-traitees
-        [HttpGet("demandes-traitees")]
-        [Authorize(Roles = "scolarite")]
-        public IActionResult GetDemandesTraitees()
-        {
-            try
-            {
-                var demandeRepo = new DemandeCompteRepository(_configuration);
-                var demandes = demandeRepo.GetDemandesTraitees();
-                return Ok(new { success = true, data = demandes });
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine($"Erreur demandes-traitees: {ex.Message}");
-                return StatusCode(500, new { success = false, message = ex.Message });
-            }
-        }
-
-        // POST: api/Auth/traiter-demande
-        [HttpPost("traiter-demande")]
-        [Authorize(Roles = "scolarite")]
-        public IActionResult TraiterDemande([FromBody] TraiterDemandeDto dto)
-        {
-            try
-            {
-                if (dto == null)
-                    return Ok(new { success = false, message = "Données invalides" });
-
-                if (dto.Action != "accepter" && dto.Action != "refuser")
-                    return Ok(new { success = false, message = "Action non reconnue (accepter/refuser)" });
-
-                var demandeRepo = new DemandeCompteRepository(_configuration);
-                var demande = demandeRepo.GetById(dto.DemandeId);
-                if (demande == null)
-                    return Ok(new { success = false, message = "Demande non trouvée" });
-
-                if (demande.Statut != "en_attente")
-                    return Ok(new { success = false, message = "Cette demande a déjà été traitée" });
-
-                var userIdClaim = User.FindFirst(ClaimTypes.NameIdentifier)?.Value;
-                int? traitePar = !string.IsNullOrEmpty(userIdClaim) ? int.Parse(userIdClaim) : null;
-
-                if (dto.Action == "accepter")
-                {
-                    if (_utilisateurRepo.EmailExists(demande.Email))
-                    {
-                        return Ok(new { success = false, message = "Un utilisateur avec cet email existe déjà" });
-                    }
-
-                    var newUser = new Utilisateur
-                    {
-                        Email = demande.Email,
-                        MotDePasse = demande.MotDePasseHash,
-                        Role = "enseignant",
-                        Statut = "actif",
-                        ReferenceId = demande.EnseignantId,
-                        CreatedAt = DateTime.Now,
-                        UpdatedAt = DateTime.Now
-                    };
-
-                    int userId = _utilisateurRepo.Add(newUser);
-                    if (userId <= 0)
-                    {
-                        return Ok(new { success = false, message = "Erreur lors de la création du compte utilisateur" });
-                    }
-
-                    demandeRepo.UpdateStatut(dto.DemandeId, "accepté", dto.Commentaire, traitePar);
-                    return Ok(new { success = true, message = "Demande acceptée et compte utilisateur créé avec succès" });
-                }
-                else // refuser
-                {
-                    if (string.IsNullOrEmpty(dto.Commentaire))
-                    {
-                        return Ok(new { success = false, message = "Un commentaire est requis pour justifier un refus" });
-                    }
-
-                    demandeRepo.UpdateStatut(dto.DemandeId, "refusé", dto.Commentaire, traitePar);
-                    return Ok(new { success = true, message = "Demande d'inscription refusée" });
-                }
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine($"Erreur traiter-demande: {ex.Message}");
-                return StatusCode(500, new { success = false, message = ex.Message });
-            }
-        }
-
         // ======================== MOT DE PASSE OUBLIÉ ========================
 
+        /// <summary>
+        /// Demande de réinitialisation du mot de passe
+        /// </summary>
         [HttpPost("forgot-password")]
         [AllowAnonymous]
         public async Task<IActionResult> ForgotPassword([FromBody] ForgotPasswordDto model)
@@ -433,6 +545,11 @@ namespace EMIT_API.Controllers
                 if (model == null || string.IsNullOrEmpty(model.Email))
                 {
                     return Ok(new { success = false, message = "Email requis" });
+                }
+
+                if (!IsValidEmail(model.Email))
+                {
+                    return Ok(new { success = false, message = "Format d'email invalide" });
                 }
 
                 // Vérifier si l'email existe
@@ -548,55 +665,9 @@ namespace EMIT_API.Controllers
             }
         }
 
-        // Dans AuthController.cs, ajoutez cette méthode pour tester l'email
-
-        [HttpPost("test-email")]
-        [AllowAnonymous]
-        public async Task<IActionResult> TestEmail([FromBody] TestEmailDto dto)
-        {
-            try
-            {
-                if (string.IsNullOrEmpty(dto.Email))
-                {
-                    return Ok(new { success = false, message = "Email requis" });
-                }
-
-                // Tester l'envoi d'email
-                bool sent = await _emailService.SendResetCodeAsync(dto.Email, "123456", "Test");
-
-                if (sent)
-                {
-                    return Ok(new
-                    {
-                        success = true,
-                        message = $"✅ Email envoyé avec succès à {dto.Email}"
-                    });
-                }
-                else
-                {
-                    return Ok(new
-                    {
-                        success = false,
-                        message = "❌ Échec de l'envoi. Vérifiez votre configuration email dans appsettings.json"
-                    });
-                }
-            }
-            catch (Exception ex)
-            {
-                return StatusCode(500, new
-                {
-                    success = false,
-                    message = ex.Message
-                });
-            }
-        }
-
-        // DTO pour le test
-        public class TestEmailDto
-        {
-            public string Email { get; set; } = string.Empty;
-        }
-        // POST: api/Auth/verify-reset-code
+        /// <summary>
+        /// Vérifie le code de réinitialisation
+        /// </summary>
         [HttpPost("verify-reset-code")]
         [AllowAnonymous]
         public IActionResult VerifyResetCode([FromBody] VerifyResetCodeDto model)
@@ -629,7 +700,7 @@ namespace EMIT_API.Controllers
             }
             catch (Exception ex)
             {
-                Console.WriteLine($"Erreur verify-reset-code: {ex.Message}");
+                Console.WriteLine($"❌ Erreur verify-reset-code: {ex.Message}");
                 return StatusCode(500, new
                 {
                     success = false,
@@ -638,7 +709,9 @@ namespace EMIT_API.Controllers
             }
         }
 
-        // POST: api/Auth/reset-password
+        /// <summary>
+        /// Réinitialise le mot de passe
+        /// </summary>
         [HttpPost("reset-password")]
         [AllowAnonymous]
         public IActionResult ResetPassword([FromBody] ResetPasswordDto model)
@@ -717,7 +790,7 @@ namespace EMIT_API.Controllers
             }
             catch (Exception ex)
             {
-                Console.WriteLine($"Erreur reset-password: {ex.Message}");
+                Console.WriteLine($"❌ Erreur reset-password: {ex.Message}");
                 return StatusCode(500, new
                 {
                     success = false,
@@ -726,8 +799,57 @@ namespace EMIT_API.Controllers
             }
         }
 
+        // ======================== TEST EMAIL ========================
+
+        /// <summary>
+        /// Test d'envoi d'email (développement seulement)
+        /// </summary>
+        [HttpPost("test-email")]
+        [AllowAnonymous]
+        public async Task<IActionResult> TestEmail([FromBody] TestEmailDto dto)
+        {
+            try
+            {
+                if (string.IsNullOrEmpty(dto.Email))
+                {
+                    return Ok(new { success = false, message = "Email requis" });
+                }
+
+                // Tester l'envoi d'email
+                bool sent = await _emailService.SendResetCodeAsync(dto.Email, "123456", "Test");
+
+                if (sent)
+                {
+                    return Ok(new
+                    {
+                        success = true,
+                        message = $"✅ Email envoyé avec succès à {dto.Email}"
+                    });
+                }
+                else
+                {
+                    return Ok(new
+                    {
+                        success = false,
+                        message = "❌ Échec de l'envoi. Vérifiez votre configuration email dans appsettings.json"
+                    });
+                }
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, new
+                {
+                    success = false,
+                    message = ex.Message
+                });
+            }
+        }
+
         // ======================== MÉTHODES PRIVÉES ========================
 
+        /// <summary>
+        /// Génère un token JWT pour l'utilisateur
+        /// </summary>
         private string GenerateJwtToken(Utilisateur user)
         {
             var jwtKey = _configuration["Jwt:Key"] ?? "votre_clé_secrète_ici_au_moins_32_caractères_longue";
@@ -738,7 +860,8 @@ namespace EMIT_API.Controllers
             {
                 new Claim(ClaimTypes.NameIdentifier, user.Id.ToString()),
                 new Claim(ClaimTypes.Email, user.Email ?? string.Empty),
-                new Claim(ClaimTypes.Role, user.Role ?? string.Empty)
+                new Claim(ClaimTypes.Role, user.Role ?? string.Empty),
+                new Claim("UserId", user.Id.ToString())
             };
 
             var token = new JwtSecurityToken(
@@ -752,6 +875,9 @@ namespace EMIT_API.Controllers
             return new JwtSecurityTokenHandler().WriteToken(token);
         }
 
+        /// <summary>
+        /// Génère un token sécurisé pour la réinitialisation
+        /// </summary>
         private string GenerateSecureToken()
         {
             byte[] randomBytes = new byte[32];
@@ -765,6 +891,9 @@ namespace EMIT_API.Controllers
             }
         }
 
+        /// <summary>
+        /// Génère un code de vérification numérique
+        /// </summary>
         private string GenerateVerificationCode(int length)
         {
             Random random = new Random();
@@ -775,10 +904,30 @@ namespace EMIT_API.Controllers
             }
             return code;
         }
+
+        /// <summary>
+        /// Valide le format d'un email
+        /// </summary>
+        private bool IsValidEmail(string email)
+        {
+            try
+            {
+                if (string.IsNullOrEmpty(email)) return false;
+                var addr = new System.Net.Mail.MailAddress(email);
+                return addr.Address == email;
+            }
+            catch
+            {
+                return false;
+            }
+        }
     }
 
     // ======================== DTOs ========================
 
+    /// <summary>
+    /// DTO pour la connexion
+    /// </summary>
     public class LoginDto
     {
         public string? Email { get; set; }
@@ -786,6 +935,9 @@ namespace EMIT_API.Controllers
         public string? Role { get; set; }
     }
 
+    /// <summary>
+    /// DTO pour l'inscription directe
+    /// </summary>
     public class RegisterDto
     {
         public string? Email { get; set; }
@@ -794,6 +946,33 @@ namespace EMIT_API.Controllers
         public int? ReferenceId { get; set; }
     }
 
+    /// <summary>
+    /// DTO pour l'inscription avec demande (enseignant)
+    /// </summary>
+    public class EnseignantRegisterDto
+    {
+        public string? Titre { get; set; }
+        public string? Nom { get; set; }
+        public string? Prenom { get; set; }
+        public string? NomAppel { get; set; }
+        public string? Email { get; set; }
+        public string? Telephone { get; set; }
+        public string? MotDePasse { get; set; }
+    }
+
+    /// <summary>
+    /// DTO pour le traitement d'une demande
+    /// </summary>
+    public class TraiterDemandeDto
+    {
+        public int DemandeId { get; set; }
+        public string? Action { get; set; } // "accepter" ou "refuser"
+        public string? Commentaire { get; set; }
+    }
+
+    /// <summary>
+    /// DTO pour la demande de réinitialisation
+    /// </summary>
     public class ForgotPasswordDto
     {
         [Required(ErrorMessage = "L'email est requis")]
@@ -801,6 +980,9 @@ namespace EMIT_API.Controllers
         public string Email { get; set; } = string.Empty;
     }
 
+    /// <summary>
+    /// DTO pour la vérification du code
+    /// </summary>
     public class VerifyResetCodeDto
     {
         [Required]
@@ -811,6 +993,9 @@ namespace EMIT_API.Controllers
         public string Code { get; set; } = string.Empty;
     }
 
+    /// <summary>
+    /// DTO pour la réinitialisation du mot de passe
+    /// </summary>
     public class ResetPasswordDto
     {
         [Required]
@@ -828,21 +1013,11 @@ namespace EMIT_API.Controllers
         public string ConfirmPassword { get; set; } = string.Empty;
     }
 
-    public class EnseignantRegisterDto
+    /// <summary>
+    /// DTO pour le test d'email
+    /// </summary>
+    public class TestEmailDto
     {
-        public string? Titre { get; set; }
-        public string? Nom { get; set; }
-        public string? Prenom { get; set; }
-        public string? NomAppel { get; set; }
-        public string? Email { get; set; }
-        public string? Telephone { get; set; }
-        public string? MotDePasse { get; set; }
-    }
-
-    public class TraiterDemandeDto
-    {
-        public int DemandeId { get; set; }
-        public string? Action { get; set; }
-        public string? Commentaire { get; set; }
+        public string Email { get; set; } = string.Empty;
     }
 }

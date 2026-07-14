@@ -4,11 +4,11 @@ import { useNavigate, Link } from 'react-router-dom';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { 
     faUserPlus, faEnvelope, faLock, faUser, 
-    faPhone, faGraduationCap, faEye, faEyeSlash,
-    faSpinner, faCheckCircle, faArrowLeft, faGlobe
+    faPhone, faGraduationCap, faEye, faEyeSlash,faExclamationTriangle, 
+    faSpinner, faCheckCircle, faArrowLeft, faGlobe, faUserTag
 } from '@fortawesome/free-solid-svg-icons';
 import toast from 'react-hot-toast';
-import authService from '../../services/authService';
+import api from '../../services/api';
 import bgImage from '../../assets/images/emit_accueil_log.png';
 
 // Traductions
@@ -16,9 +16,9 @@ const translations = {
     fr: {
         title: 'Inscription Enseignant',
         subtitle: 'Créez votre compte pour accéder à la plateforme EMIT',
-        titleSuccess: 'Inscription réussie !',
-        subtitleSuccess: 'Votre compte a été créé avec succès.',
-        redirectMessage: 'Redirection vers la connexion dans quelques secondes...',
+        titleSuccess: 'Demande envoyée !',
+        subtitleSuccess: 'Votre demande d\'inscription a été envoyée avec succès.',
+        redirectMessage: 'Un email de confirmation vous sera envoyé une fois votre compte validé par la scolarité.',
         loginNow: 'Se connecter maintenant',
         titleField: 'Titre',
         lastName: 'Nom *',
@@ -44,21 +44,24 @@ const translations = {
         phoneDigits: '9 ou 10 chiffres',
         passwordMinLength: 'Minimum 6 caractères',
         passwordMismatch: 'Les mots de passe ne correspondent pas',
-        registrationSuccess: 'Inscription réussie !',
+        registrationSuccess: 'Demande envoyée avec succès !',
         registrationError: "Erreur lors de l'inscription",
         configError: 'Erreur de configuration. Contactez l\'administrateur.',
         serverError: 'Erreur de connexion au serveur',
         fixErrors: 'Veuillez corriger les erreurs',
         french: 'Français',
         english: 'English',
-        malagasy: 'Malagasy'
+        malagasy: 'Malagasy',
+        pendingTitle: 'Demande en attente',
+        pendingMessage: 'Votre demande a été envoyée à la scolarité pour validation.',
+        pendingWait: 'Vous serez notifié par email dès que votre compte sera activé.'
     },
     en: {
         title: 'Teacher Registration',
         subtitle: 'Create your account to access the EMIT platform',
-        titleSuccess: 'Registration successful!',
-        subtitleSuccess: 'Your account has been created successfully.',
-        redirectMessage: 'Redirecting to login in a few seconds...',
+        titleSuccess: 'Request sent!',
+        subtitleSuccess: 'Your registration request has been sent successfully.',
+        redirectMessage: 'You will receive a confirmation email once your account is validated by the administration.',
         loginNow: 'Login now',
         titleField: 'Title',
         lastName: 'Last name *',
@@ -84,21 +87,24 @@ const translations = {
         phoneDigits: '9 or 10 digits',
         passwordMinLength: 'Minimum 6 characters',
         passwordMismatch: 'Passwords do not match',
-        registrationSuccess: 'Registration successful!',
+        registrationSuccess: 'Request sent successfully!',
         registrationError: 'Registration error',
         configError: 'Configuration error. Please contact administrator.',
         serverError: 'Server connection error',
         fixErrors: 'Please fix the errors',
         french: 'French',
         english: 'English',
-        malagasy: 'Malagasy'
+        malagasy: 'Malagasy',
+        pendingTitle: 'Pending request',
+        pendingMessage: 'Your request has been sent to the administration for validation.',
+        pendingWait: 'You will be notified by email once your account is activated.'
     },
     mg: {
         title: 'Fisoratana Mpampianatra',
         subtitle: 'Hamorona kaonty hidirana amin\'ny sehatra EMIT',
-        titleSuccess: 'Vita soa aman-tsara ny fisoratana!',
-        subtitleSuccess: 'Noforonina soa aman-tsara ny kaontinao.',
-        redirectMessage: 'Hiverina any amin\'ny fidirana ao anatin\'ny segondra vitsivitsy...',
+        titleSuccess: 'Nalefa ny fangatahana!',
+        subtitleSuccess: 'Nalefa soa aman-tsara ny fangatahana fisoratana.',
+        redirectMessage: 'Handray mailaka fanamafisana ianao rehefa voamarina ny kaontinao.',
         loginNow: 'Hiditra ankehitriny',
         titleField: 'Saha',
         lastName: 'Anarana *',
@@ -124,21 +130,30 @@ const translations = {
         phoneDigits: 'Isa 9 na 10',
         passwordMinLength: 'Farafahakeliny 6 tarehintsoratra',
         passwordMismatch: 'Tsy mifanaraka ny tenimiafina',
-        registrationSuccess: 'Vita soa aman-tsara ny fisoratana!',
+        registrationSuccess: 'Vita soa aman-tsara ny fandefasana!',
         registrationError: 'Hadisoana tamin\'ny fisoratana',
         configError: 'Hadisoana tamin\'ny fanamboarana. Mifandraisa amin\'ny mpitantana.',
         serverError: 'Hadisoana tamin\'ny fifandraisana tamin\'ny servery',
         fixErrors: 'Fanamboarana ny hadisoana',
         french: 'Frantsay',
         english: 'Anglisy',
-        malagasy: 'Malagasy'
+        malagasy: 'Malagasy',
+        pendingTitle: 'Miandry fanamarinana',
+        pendingMessage: 'Nalefa tany amin\'ny biraom-pianarana ny fangatahanao.',
+        pendingWait: 'Hahazo mailaka ianao rehefa tafamarina ny kaontinao.'
     }
 };
 
 const Register = () => {
     const [form, setForm] = useState({
-        titre: 'Mr', nom: '', prenom: '', nomAppel: '',
-        email: '', telephone: '', motDePasse: '', confirmMotDePasse: ''
+        titre: 'Mr', 
+        nom: '', 
+        prenom: '', 
+        nomAppel: '',
+        email: '', 
+        telephone: '', 
+        motDePasse: '', 
+        confirmMotDePasse: ''
     });
     const [showPassword, setShowPassword] = useState(false);
     const [showConfirmPassword, setShowConfirmPassword] = useState(false);
@@ -175,79 +190,153 @@ const Register = () => {
         muted: '#64748B',
         danger: '#ef4444',
         success: '#22c55e',
+        warning: '#D69E2E'
     };
+
+    // ─── VALIDATION DES CHAMPS AVEC CONTROLE EN TEMPS REEL ────────────────
 
     const validateField = (name, value) => {
         switch (name) {
-            case 'nom': case 'prenom': case 'nomAppel':
+            case 'nom':
                 if (!value.trim()) return t.required;
-                if (!/^[A-Za-zÀ-ÿ\s]+$/.test(value)) return t.lettersOnly;
+                // Permet uniquement les lettres, espaces, accents, apostrophes et tirets
+                if (!/^[A-Za-zÀ-ÿ\s'-]+$/.test(value)) return t.lettersOnly;
                 return '';
+            
+            case 'prenom':
+                if (!value.trim()) return t.required;
+                // Permet uniquement les lettres, espaces, accents, apostrophes et tirets
+                if (!/^[A-Za-zÀ-ÿ\s'-]+$/.test(value)) return t.lettersOnly;
+                return '';
+            
+            case 'nomAppel':
+                if (!value.trim()) return t.required;
+                // Permet uniquement les lettres, espaces, accents, apostrophes et tirets
+                if (!/^[A-Za-zÀ-ÿ\s'-]+$/.test(value)) return t.lettersOnly;
+                return '';
+            
             case 'email':
                 if (!value.trim()) return t.required;
                 if (!/^[^\s@]+@([^\s@]+\.)+[^\s@]+$/.test(value)) return t.invalidEmail;
                 return '';
+            
             case 'telephone':
                 if (value && !/^[0-9]{9,10}$/.test(value)) return t.phoneDigits;
                 return '';
+            
             case 'motDePasse':
                 if (!value) return t.required;
                 if (value.length < 6) return t.passwordMinLength;
                 return '';
+            
             case 'confirmMotDePasse':
                 if (value !== form.motDePasse) return t.passwordMismatch;
                 return '';
+            
             default: return '';
         }
     };
 
+    // ─── HANDLE CHANGE AVEC FILTRAGE EN TEMPS REEL ─────────────────────────
+
     const handleChange = (e) => {
         const { name, value } = e.target;
-        setForm({ ...form, [name]: value });
-        setErrors(prev => ({ ...prev, [name]: validateField(name, value) }));
+        let filteredValue = value;
+
+        // ─── FILTRAGE PAR TYPE DE CHAMP ──────────────────────────────────────
+        switch (name) {
+            case 'nom':
+            case 'prenom':
+            case 'nomAppel':
+                // Ne garde que les lettres, espaces, accents, apostrophes et tirets
+                filteredValue = value.replace(/[^A-Za-zÀ-ÿ\s'-]/g, '');
+                break;
+            
+            case 'telephone':
+                // Ne garde que les chiffres
+                filteredValue = value.replace(/\D/g, '');
+                // Limite à 10 chiffres
+                if (filteredValue.length > 10) {
+                    filteredValue = filteredValue.slice(0, 10);
+                }
+                break;
+            
+            case 'email':
+                // Supprime les espaces
+                filteredValue = value.replace(/\s/g, '');
+                break;
+            
+            default:
+                filteredValue = value;
+        }
+
+        // Mise à jour du formulaire avec la valeur filtrée
+        setForm({ ...form, [name]: filteredValue });
+        
+        // Validation en temps réel
+        setErrors(prev => ({ 
+            ...prev, 
+            [name]: validateField(name, filteredValue) 
+        }));
     };
+
+    // ─── VALIDATION COMPLETE DU FORMULAIRE ──────────────────────────────────
 
     const validateForm = () => {
         const newErrors = {};
-        ['nom','prenom','nomAppel','email','telephone','motDePasse','confirmMotDePasse'].forEach(f => {
+        const fields = ['nom', 'prenom', 'nomAppel', 'email', 'telephone', 'motDePasse', 'confirmMotDePasse'];
+        
+        fields.forEach(f => {
             newErrors[f] = validateField(f, form[f]);
         });
+        
         setErrors(newErrors);
-        return !Object.values(newErrors).some(e => e);
+        return !Object.values(newErrors).some(e => e && e.length > 0);
     };
+
+    // ─── SOUMISSION DU FORMULAIRE ───────────────────────────────────────────
 
     const handleSubmit = async (e) => {
         e.preventDefault();
+        
+        // Valider tous les champs avant soumission
         if (!validateForm()) { 
             toast.error(t.fixErrors); 
             return; 
         }
+        
         setLoading(true);
         try {
             const userData = {
-                titre: form.titre, nom: form.nom, prenom: form.prenom,
-                nomAppel: form.nomAppel, email: form.email,
-                telephone: form.telephone, motDePasse: form.motDePasse
+                titre: form.titre, 
+                nom: form.nom.trim(), 
+                prenom: form.prenom.trim(),
+                nomAppel: form.nomAppel.trim(), 
+                email: form.email.trim().toLowerCase(),
+                telephone: form.telephone.trim(), 
+                motDePasse: form.motDePasse
             };
-            if (!authService || typeof authService.register !== 'function') {
-                toast.error(t.configError);
-                setLoading(false);
-                return;
-            }
-            const result = await authService.register(userData);
-            if (result.success) {
+
+            // Appel à l'API register-demande
+            const response = await api.post('/Auth/register-demande', userData);
+            
+            if (response.data.success) {
                 setSubmitSuccess(true);
                 toast.success(t.registrationSuccess);
-                setTimeout(() => navigate('/login'), 3000);
+                // Redirection automatique après 5 secondes
+                setTimeout(() => navigate('/login'), 5000);
             } else {
-                toast.error(result.message || t.registrationError);
+                toast.error(response.data.message || t.registrationError);
             }
         } catch (error) {
+            console.error('Erreur inscription:', error);
             toast.error(t.serverError);
         } finally {
             setLoading(false);
         }
     };
+
+    // ─── STYLES DES INPUTS ───────────────────────────────────────────────────
 
     const inputStyle = (fieldName) => ({
         width: '100%',
@@ -262,6 +351,7 @@ const Register = () => {
         boxShadow: focusedField === fieldName ? `0 0 0 3px rgba(137,196,225,0.2)` : 'none',
         color: colors.primary,
         background: 'rgba(255,255,255,0.8)',
+        fontFamily: "'Segoe UI', sans-serif",
     });
 
     const labelStyle = {
@@ -272,6 +362,8 @@ const Register = () => {
         fontSize: '0.78rem',
         letterSpacing: '0.3px',
     };
+
+    // ─── ÉCRAN DE SUCCÈS ──────────────────────────────────────────────────────
 
     if (submitSuccess) {
         return (
@@ -300,7 +392,7 @@ const Register = () => {
                     WebkitBackdropFilter: 'blur(10px)',
                     borderRadius: '24px',
                     padding: '48px 40px',
-                    maxWidth: '420px',
+                    maxWidth: '480px',
                     width: '100%',
                     textAlign: 'center',
                     boxShadow: '0 32px 64px rgba(0,0,0,0.2), 0 0 0 1px rgba(255,255,255,0.3)',
@@ -317,32 +409,37 @@ const Register = () => {
                     `}</style>
                     <div style={{
                         width: '80px', height: '80px',
-                        background: 'rgba(34,197,94,0.1)',
+                        background: 'rgba(214,158,46,0.1)',
                         borderRadius: '50%',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
                         margin: '0 auto 20px',
                     }}>
-                        <FontAwesomeIcon icon={faCheckCircle} style={{ fontSize: '2.5rem', color: colors.success }} />
+                        <FontAwesomeIcon icon={faCheckCircle} style={{ fontSize: '2.5rem', color: colors.warning }} />
                     </div>
                     <h2 style={{ fontSize: '1.6rem', color: colors.primary, marginBottom: '12px' }}>
                         {t.titleSuccess}
                     </h2>
-                    <p style={{ color: colors.muted, marginBottom: '24px' }}>
+                    <p style={{ color: colors.muted, marginBottom: '16px' }}>
                         {t.subtitleSuccess}
                     </p>
                     <div style={{
-                        background: 'rgba(34,197,94,0.08)',
-                        border: `1px solid rgba(34,197,94,0.2)`,
+                        background: 'rgba(214,158,46,0.08)',
+                        border: `1px solid rgba(214,158,46,0.2)`,
                         borderRadius: '10px',
-                        padding: '14px',
+                        padding: '16px',
                         marginBottom: '20px',
-                        color: '#166534',
-                        fontSize: '0.85rem',
+                        color: '#6B3A00',
+                        fontSize: '0.9rem',
                     }}>
-                        {t.redirectMessage}
+                        <strong>{t.pendingTitle}</strong>
+                        <p style={{ marginTop: '8px', fontSize: '0.85rem' }}>{t.pendingMessage}</p>
+                        <p style={{ marginTop: '4px', fontSize: '0.8rem', color: '#8B5A2B' }}>{t.pendingWait}</p>
                     </div>
+                    <p style={{ color: colors.muted, fontSize: '0.8rem', marginBottom: '16px' }}>
+                        {t.redirectMessage}
+                    </p>
                     <Link to="/login" style={{
                         display: 'inline-flex',
                         alignItems: 'center',
@@ -371,6 +468,8 @@ const Register = () => {
         );
     }
 
+    // ─── FORMULAIRE D'INSCRIPTION ───────────────────────────────────────────
+
     return (
         <div style={{
             minHeight: '100vh',
@@ -382,7 +481,6 @@ const Register = () => {
             position: 'relative',
             overflow: 'hidden',
         }}>
-            {/* Overlay pour l'image de fond */}
             <div style={{
                 position: 'absolute',
                 top: 0,
@@ -427,9 +525,11 @@ const Register = () => {
                 input:focus, select:focus {
                     border-color: ${colors.secondary} !important;
                 }
+                .error-message {
+                    animation: fadeInUp 0.3s ease both;
+                }
             `}</style>
 
-            {/* Formes décoratives */}
             <div style={{
                 position: 'absolute', top: '-80px', right: '-80px',
                 width: '350px', height: '350px',
@@ -468,7 +568,6 @@ const Register = () => {
                     boxShadow: '0 32px 64px rgba(0,0,0,0.2), 0 0 0 1px rgba(255,255,255,0.3)',
                     border: '1px solid rgba(255,255,255,0.4)',
                 }}>
-                    {/* Header */}
                     <div style={{ textAlign: 'center', marginBottom: '28px' }}>
                         <div style={{
                             display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
@@ -499,7 +598,7 @@ const Register = () => {
                         </p>
                     </div>
 
-                    <form onSubmit={handleSubmit}>
+                    <form onSubmit={handleSubmit} noValidate>
                         {/* Titre / Title */}
                         <div style={{ marginBottom: '16px' }}>
                             <label style={labelStyle}>{t.titleField}</label>
@@ -518,7 +617,10 @@ const Register = () => {
                         {/* Nom + Prénom / Last name + First name */}
                         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '14px', marginBottom: '16px' }}>
                             <div>
-                                <label style={labelStyle}>{t.lastName}</label>
+                                <label style={labelStyle}>
+                                    <FontAwesomeIcon icon={faUser} style={{ marginRight: '6px', color: colors.secondary, fontSize: '0.7rem' }} />
+                                    {t.lastName}
+                                </label>
                                 <input 
                                     type="text" 
                                     name="nom" 
@@ -529,11 +631,28 @@ const Register = () => {
                                     style={inputStyle('nom')}
                                     onFocus={() => setFocusedField('nom')} 
                                     onBlur={() => setFocusedField(null)}
+                                    autoComplete="family-name"
+                                    pattern="[A-Za-zÀ-ÿ\s'-]+"
+                                    title="Lettres, espaces, accents, apostrophes et tirets uniquement"
                                 />
-                                {errors.nom && <span style={{ color: colors.danger, fontSize: '0.7rem', marginTop: '4px', display: 'block' }}>{errors.nom}</span>}
+                                {errors.nom && (
+                                    <span className="error-message" style={{ 
+                                        color: colors.danger, 
+                                        fontSize: '0.7rem', 
+                                        marginTop: '4px', 
+                                        display: 'block',
+                                        fontWeight: '500'
+                                    }}>
+                                        <FontAwesomeIcon icon={faExclamationTriangle} style={{ marginRight: '4px', fontSize: '0.6rem' }} />
+                                        {errors.nom}
+                                    </span>
+                                )}
                             </div>
                             <div>
-                                <label style={labelStyle}>{t.firstName}</label>
+                                <label style={labelStyle}>
+                                    <FontAwesomeIcon icon={faUser} style={{ marginRight: '6px', color: colors.secondary, fontSize: '0.7rem' }} />
+                                    {t.firstName}
+                                </label>
                                 <input 
                                     type="text" 
                                     name="prenom" 
@@ -544,15 +663,29 @@ const Register = () => {
                                     style={inputStyle('prenom')}
                                     onFocus={() => setFocusedField('prenom')} 
                                     onBlur={() => setFocusedField(null)}
+                                    autoComplete="given-name"
+                                    pattern="[A-Za-zÀ-ÿ\s'-]+"
+                                    title="Lettres, espaces, accents, apostrophes et tirets uniquement"
                                 />
-                                {errors.prenom && <span style={{ color: colors.danger, fontSize: '0.7rem', marginTop: '4px', display: 'block' }}>{errors.prenom}</span>}
+                                {errors.prenom && (
+                                    <span className="error-message" style={{ 
+                                        color: colors.danger, 
+                                        fontSize: '0.7rem', 
+                                        marginTop: '4px', 
+                                        display: 'block',
+                                        fontWeight: '500'
+                                    }}>
+                                        <FontAwesomeIcon icon={faExclamationTriangle} style={{ marginRight: '4px', fontSize: '0.6rem' }} />
+                                        {errors.prenom}
+                                    </span>
+                                )}
                             </div>
                         </div>
 
                         {/* Nom d'appel / Display name */}
                         <div style={{ marginBottom: '16px' }}>
                             <label style={labelStyle}>
-                                <FontAwesomeIcon icon={faUser} style={{ marginRight: '6px', color: colors.secondary }} />
+                                <FontAwesomeIcon icon={faUserTag} style={{ marginRight: '6px', color: colors.secondary, fontSize: '0.7rem' }} />
                                 {t.callName}
                             </label>
                             <input 
@@ -565,14 +698,28 @@ const Register = () => {
                                 style={inputStyle('nomAppel')}
                                 onFocus={() => setFocusedField('nomAppel')} 
                                 onBlur={() => setFocusedField(null)}
+                                autoComplete="nickname"
+                                pattern="[A-Za-zÀ-ÿ\s'-]+"
+                                title="Lettres, espaces, accents, apostrophes et tirets uniquement"
                             />
-                            {errors.nomAppel && <span style={{ color: colors.danger, fontSize: '0.7rem', marginTop: '4px', display: 'block' }}>{errors.nomAppel}</span>}
+                            {errors.nomAppel && (
+                                <span className="error-message" style={{ 
+                                    color: colors.danger, 
+                                    fontSize: '0.7rem', 
+                                    marginTop: '4px', 
+                                    display: 'block',
+                                    fontWeight: '500'
+                                }}>
+                                    <FontAwesomeIcon icon={faExclamationTriangle} style={{ marginRight: '4px', fontSize: '0.6rem' }} />
+                                    {errors.nomAppel}
+                                </span>
+                            )}
                         </div>
 
                         {/* Email */}
                         <div style={{ marginBottom: '16px' }}>
                             <label style={labelStyle}>
-                                <FontAwesomeIcon icon={faEnvelope} style={{ marginRight: '6px', color: colors.secondary }} />
+                                <FontAwesomeIcon icon={faEnvelope} style={{ marginRight: '6px', color: colors.secondary, fontSize: '0.7rem' }} />
                                 {t.email}
                             </label>
                             <input 
@@ -585,14 +732,28 @@ const Register = () => {
                                 style={inputStyle('email')}
                                 onFocus={() => setFocusedField('email')} 
                                 onBlur={() => setFocusedField(null)}
+                                autoComplete="email"
+                                pattern="[^\s@]+@([^\s@]+\.)+[^\s@]+"
+                                title="Format d'email valide: nom@domaine.com"
                             />
-                            {errors.email && <span style={{ color: colors.danger, fontSize: '0.7rem', marginTop: '4px', display: 'block' }}>{errors.email}</span>}
+                            {errors.email && (
+                                <span className="error-message" style={{ 
+                                    color: colors.danger, 
+                                    fontSize: '0.7rem', 
+                                    marginTop: '4px', 
+                                    display: 'block',
+                                    fontWeight: '500'
+                                }}>
+                                    <FontAwesomeIcon icon={faExclamationTriangle} style={{ marginRight: '4px', fontSize: '0.6rem' }} />
+                                    {errors.email}
+                                </span>
+                            )}
                         </div>
 
                         {/* Téléphone / Phone */}
                         <div style={{ marginBottom: '16px' }}>
                             <label style={labelStyle}>
-                                <FontAwesomeIcon icon={faPhone} style={{ marginRight: '6px', color: colors.secondary }} />
+                                <FontAwesomeIcon icon={faPhone} style={{ marginRight: '6px', color: colors.secondary, fontSize: '0.7rem' }} />
                                 {t.phone}
                             </label>
                             <input 
@@ -604,14 +765,41 @@ const Register = () => {
                                 style={inputStyle('telephone')}
                                 onFocus={() => setFocusedField('telephone')} 
                                 onBlur={() => setFocusedField(null)}
+                                autoComplete="tel"
+                                pattern="[0-9]{9,10}"
+                                title="9 ou 10 chiffres uniquement"
+                                maxLength="10"
                             />
-                            {errors.telephone && <span style={{ color: colors.danger, fontSize: '0.7rem', marginTop: '4px', display: 'block' }}>{errors.telephone}</span>}
+                            {errors.telephone && (
+                                <span className="error-message" style={{ 
+                                    color: colors.danger, 
+                                    fontSize: '0.7rem', 
+                                    marginTop: '4px', 
+                                    display: 'block',
+                                    fontWeight: '500'
+                                }}>
+                                    <FontAwesomeIcon icon={faExclamationTriangle} style={{ marginRight: '4px', fontSize: '0.6rem' }} />
+                                    {errors.telephone}
+                                </span>
+                            )}
+                            {form.telephone && !errors.telephone && form.telephone.length > 0 && (
+                                <span style={{ 
+                                    color: colors.success, 
+                                    fontSize: '0.65rem', 
+                                    marginTop: '4px', 
+                                    display: 'block',
+                                    fontWeight: '500'
+                                }}>
+                                    <FontAwesomeIcon icon={faCheckCircle} style={{ marginRight: '4px', fontSize: '0.6rem' }} />
+                                    {form.telephone.length} chiffres
+                                </span>
+                            )}
                         </div>
 
                         {/* Mot de passe / Password */}
                         <div style={{ marginBottom: '16px' }}>
                             <label style={labelStyle}>
-                                <FontAwesomeIcon icon={faLock} style={{ marginRight: '6px', color: colors.secondary }} />
+                                <FontAwesomeIcon icon={faLock} style={{ marginRight: '6px', color: colors.secondary, fontSize: '0.7rem' }} />
                                 {t.password}
                             </label>
                             <div style={{ position: 'relative' }}>
@@ -625,6 +813,8 @@ const Register = () => {
                                     style={{ ...inputStyle('motDePasse'), paddingRight: '42px' }}
                                     onFocus={() => setFocusedField('motDePasse')} 
                                     onBlur={() => setFocusedField(null)}
+                                    autoComplete="new-password"
+                                    minLength="6"
                                 />
                                 <button 
                                     type="button" 
@@ -639,20 +829,46 @@ const Register = () => {
                                         cursor: 'pointer', 
                                         color: colors.muted,
                                         transition: 'color 0.2s ease',
+                                        padding: '4px',
+                                        borderRadius: '4px'
                                     }}
                                     onMouseEnter={(e) => e.currentTarget.style.color = colors.secondary}
                                     onMouseLeave={(e) => e.currentTarget.style.color = colors.muted}
+                                    aria-label={showPassword ? "Masquer le mot de passe" : "Afficher le mot de passe"}
                                 >
                                     <FontAwesomeIcon icon={showPassword ? faEyeSlash : faEye} />
                                 </button>
                             </div>
-                            {errors.motDePasse && <span style={{ color: colors.danger, fontSize: '0.7rem', marginTop: '4px', display: 'block' }}>{errors.motDePasse}</span>}
+                            {errors.motDePasse && (
+                                <span className="error-message" style={{ 
+                                    color: colors.danger, 
+                                    fontSize: '0.7rem', 
+                                    marginTop: '4px', 
+                                    display: 'block',
+                                    fontWeight: '500'
+                                }}>
+                                    <FontAwesomeIcon icon={faExclamationTriangle} style={{ marginRight: '4px', fontSize: '0.6rem' }} />
+                                    {errors.motDePasse}
+                                </span>
+                            )}
+                            {form.motDePasse && !errors.motDePasse && form.motDePasse.length >= 6 && (
+                                <span style={{ 
+                                    color: colors.success, 
+                                    fontSize: '0.65rem', 
+                                    marginTop: '4px', 
+                                    display: 'block',
+                                    fontWeight: '500'
+                                }}>
+                                    <FontAwesomeIcon icon={faCheckCircle} style={{ marginRight: '4px', fontSize: '0.6rem' }} />
+                                    Mot de passe valide ({form.motDePasse.length} caractères)
+                                </span>
+                            )}
                         </div>
 
                         {/* Confirmer mot de passe / Confirm password */}
                         <div style={{ marginBottom: '24px' }}>
                             <label style={labelStyle}>
-                                <FontAwesomeIcon icon={faLock} style={{ marginRight: '6px', color: colors.secondary }} />
+                                <FontAwesomeIcon icon={faLock} style={{ marginRight: '6px', color: colors.secondary, fontSize: '0.7rem' }} />
                                 {t.confirmPassword}
                             </label>
                             <div style={{ position: 'relative' }}>
@@ -666,6 +882,7 @@ const Register = () => {
                                     style={{ ...inputStyle('confirmMotDePasse'), paddingRight: '42px' }}
                                     onFocus={() => setFocusedField('confirmMotDePasse')} 
                                     onBlur={() => setFocusedField(null)}
+                                    autoComplete="new-password"
                                 />
                                 <button 
                                     type="button" 
@@ -680,14 +897,40 @@ const Register = () => {
                                         cursor: 'pointer', 
                                         color: colors.muted,
                                         transition: 'color 0.2s ease',
+                                        padding: '4px',
+                                        borderRadius: '4px'
                                     }}
                                     onMouseEnter={(e) => e.currentTarget.style.color = colors.secondary}
                                     onMouseLeave={(e) => e.currentTarget.style.color = colors.muted}
+                                    aria-label={showConfirmPassword ? "Masquer le mot de passe" : "Afficher le mot de passe"}
                                 >
                                     <FontAwesomeIcon icon={showConfirmPassword ? faEyeSlash : faEye} />
                                 </button>
                             </div>
-                            {errors.confirmMotDePasse && <span style={{ color: colors.danger, fontSize: '0.7rem', marginTop: '4px', display: 'block' }}>{errors.confirmMotDePasse}</span>}
+                            {errors.confirmMotDePasse && (
+                                <span className="error-message" style={{ 
+                                    color: colors.danger, 
+                                    fontSize: '0.7rem', 
+                                    marginTop: '4px', 
+                                    display: 'block',
+                                    fontWeight: '500'
+                                }}>
+                                    <FontAwesomeIcon icon={faExclamationTriangle} style={{ marginRight: '4px', fontSize: '0.6rem' }} />
+                                    {errors.confirmMotDePasse}
+                                </span>
+                            )}
+                            {form.confirmMotDePasse && !errors.confirmMotDePasse && form.motDePasse === form.confirmMotDePasse && form.motDePasse.length >= 6 && (
+                                <span style={{ 
+                                    color: colors.success, 
+                                    fontSize: '0.65rem', 
+                                    marginTop: '4px', 
+                                    display: 'block',
+                                    fontWeight: '500'
+                                }}>
+                                    <FontAwesomeIcon icon={faCheckCircle} style={{ marginRight: '4px', fontSize: '0.6rem' }} />
+                                    Les mots de passe correspondent
+                                </span>
+                            )}
                         </div>
 
                         <button 
@@ -739,7 +982,6 @@ const Register = () => {
                         </Link>
                     </div>
 
-                    {/* ─── Footer avec sélecteur de langue ────────────────────── */}
                     <div style={{
                         marginTop: '16px',
                         paddingTop: '16px',

@@ -1,0 +1,255 @@
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\appsettings.Development.json
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\appsettings.json
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.staticwebassets.endpoints.json
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.exe
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.deps.json
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.runtimeconfig.json
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.pdb
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\BCrypt-Net-Next.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\System.Data.SqlClient.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.csproj.AssemblyReference.cache
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.GeneratedMSBuildEditorConfig.editorconfig
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.AssemblyInfoInputs.cache
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.AssemblyInfo.cs
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.csproj.CoreCompileInputs.cache
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.MvcApplicationPartsAssemblyInfo.cs
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.MvcApplicationPartsAssemblyInfo.cache
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\scopedcss\bundle\EMIT_API.styles.css
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.build.json
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.development.json
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.csproj.Up2Date
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\refint\EMIT_API.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.pdb
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.genruntimeconfig.cache
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\ref\EMIT_API.dll
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\Leçons DA2I L3\ASP NET Dr Brice\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.staticwebassets.runtime.json
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\appsettings.Development.json
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.staticwebassets.endpoints.json
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\appsettings.json
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.staticwebassets.runtime.json
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.exe
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.deps.json
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.runtimeconfig.json
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.dll
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.pdb
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\BCrypt-Net-Next.dll
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\System.Data.SqlClient.dll
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.csproj.AssemblyReference.cache
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.GeneratedMSBuildEditorConfig.editorconfig
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.AssemblyInfoInputs.cache
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.AssemblyInfo.cs
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.csproj.CoreCompileInputs.cache
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.MvcApplicationPartsAssemblyInfo.cs
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.MvcApplicationPartsAssemblyInfo.cache
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\scopedcss\bundle\EMIT_API.styles.css
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.build.json
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.development.json
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.csproj.Up2Date
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.dll
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\refint\EMIT_API.dll
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.pdb
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.genruntimeconfig.cache
+D:\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\ref\EMIT_API.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\appsettings.Development.json
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\appsettings.json
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.staticwebassets.endpoints.json
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.staticwebassets.runtime.json
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.exe
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.deps.json
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.runtimeconfig.json
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.pdb
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\BCrypt-Net-Next.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\System.Data.SqlClient.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.csproj.AssemblyReference.cache
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.GeneratedMSBuildEditorConfig.editorconfig
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.AssemblyInfoInputs.cache
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.AssemblyInfo.cs
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.csproj.CoreCompileInputs.cache
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.MvcApplicationPartsAssemblyInfo.cs
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.MvcApplicationPartsAssemblyInfo.cache
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\scopedcss\bundle\EMIT_API.styles.css
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.build.json
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.development.json
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.csproj.Up2Date
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\refint\EMIT_API.dll
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.pdb
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.genruntimeconfig.cache
+E:\Leçons DA2I L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\ref\EMIT_API.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\appsettings.json
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.staticwebassets.endpoints.json
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.staticwebassets.runtime.json
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.exe
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.deps.json
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.runtimeconfig.json
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.pdb
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\BCrypt-Net-Next.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\System.Data.SqlClient.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.csproj.AssemblyReference.cache
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.AssemblyInfoInputs.cache
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.AssemblyInfo.cs
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.csproj.CoreCompileInputs.cache
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\scopedcss\bundle\EMIT_API.styles.css
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.csproj.Up2Date
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\refint\EMIT_API.dll
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.pdb
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.genruntimeconfig.cache
+C:\Users\Elie Samuel\Desktop\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\ref\EMIT_API.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\appsettings.Development.json
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.staticwebassets.endpoints.json
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\appsettings.json
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.staticwebassets.runtime.json
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.exe
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.deps.json
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.runtimeconfig.json
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\EMIT_API.pdb
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\BCrypt-Net-Next.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\System.Data.SqlClient.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\bin\Debug\net8.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.csproj.AssemblyReference.cache
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.AssemblyInfoInputs.cache
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.AssemblyInfo.cs
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.csproj.CoreCompileInputs.cache
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.MvcApplicationPartsAssemblyInfo.cs
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.MvcApplicationPartsAssemblyInfo.cache
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\scopedcss\bundle\EMIT_API.styles.css
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.build.json
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.development.json
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.csproj.Up2Date
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\refint\EMIT_API.dll
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.pdb
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\EMIT_API.genruntimeconfig.cache
+D:\Projet L3\EMIT_FullStack\EMIT_API\EMIT_API\obj\Debug\net8.0\ref\EMIT_API.dll

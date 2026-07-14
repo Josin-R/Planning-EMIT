@@ -1,0 +1,1010 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Auth\\Login.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Auth\\Login.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Auth\\Login.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Auth\\Login.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\styles\\Dashboard.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Scolarite\\styles\\Dashboard.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\Dashboard.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Scolarite\\Dashboard.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Layout\\TopBar.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Layout\\TopBar.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Layout\\TopBar.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Layout\\TopBar.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Layout\\Sidebar.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Layout\\Sidebar.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Layout\\Sidebar.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Layout\\Sidebar.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Layout\\Layout.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Layout\\Layout.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Layout\\Layout.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Layout\\Layout.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\context\\AuthContext.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\context\\AuthContext.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\App.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\App.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\public\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:public\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Layout\\Footer.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Layout\\Footer.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Common\\StatCard.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Common\\StatCard.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Common\\ChartCard.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Common\\ChartCard.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Common\\DataTable.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Common\\DataTable.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Common\\LoadingSpinner.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Common\\LoadingSpinner.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Common\\ErrorAlert.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Common\\ErrorAlert.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Forms\\SalleForm.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Forms\\SalleForm.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Forms\\EnseignantForm.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Forms\\EnseignantForm.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Forms\\GroupeForm.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Forms\\GroupeForm.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Forms\\MatiereForm.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Forms\\MatiereForm.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Forms\\EmploiForm.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Forms\\EmploiForm.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Charts\\MonthlyChart.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Charts\\MonthlyChart.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Charts\\DailyChart.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Charts\\DailyChart.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Charts\\RepartitionChart.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Charts\\RepartitionChart.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\GererSalles.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Scolarite\\GererSalles.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\GererEnseignants.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Scolarite\\GererEnseignants.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\GererGroupes.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Scolarite\\GererGroupes.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\GererMatieres.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Scolarite\\GererMatieres.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\GererEmploi.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Scolarite\\GererEmploi.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\styles\\Gestion.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Scolarite\\styles\\Gestion.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Etudiant\\Accueil.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Etudiant\\Accueil.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Etudiant\\VoirEmploi.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Etudiant\\VoirEmploi.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Etudiant\\styles\\EmploiEtudiant.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Etudiant\\styles\\EmploiEtudiant.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Enseignant\\Dashboard.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Enseignant\\Dashboard.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Enseignant\\GererDisponibilites.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Enseignant\\GererDisponibilites.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Enseignant\\styles\\Enseignant.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Enseignant\\styles\\Enseignant.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\api.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\services\\api.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\authService.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\services\\authService.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\salleService.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\services\\salleService.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\enseignantService.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\services\\enseignantService.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\groupeService.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\services\\groupeService.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\matiereService.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\services\\matiereService.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\emploiService.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\services\\emploiService.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\indisponibiliteService.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\services\\indisponibiliteService.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\hooks\\useAuth.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\hooks\\useAuth.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\hooks\\useFetch.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\hooks\\useFetch.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\hooks\\useNotification.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\hooks\\useNotification.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\utils\\formatters.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\utils\\formatters.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\utils\\helpers.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\utils\\helpers.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\utils\\constants.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\utils\\constants.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\assets\\styles\\theme.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\assets\\styles\\theme.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\assets\\styles\\global.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\assets\\styles\\global.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Layout.css",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Layout\\Layout.css",
+              "RelativeDocumentMoniker": "src\\components\\Layout\\Layout.css",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Layout\\Layout.css",
+              "RelativeToolTip": "src\\components\\Layout\\Layout.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-14T06:43:42.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Sidebar.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Layout\\Sidebar.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Layout\\Sidebar.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Layout\\Sidebar.jsx",
+              "RelativeToolTip": "src\\components\\Layout\\Sidebar.jsx",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAiwGMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:38:30.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Sidebar.css",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Layout\\Sidebar.css",
+              "RelativeDocumentMoniker": "src\\components\\Layout\\Sidebar.css",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Layout\\Sidebar.css",
+              "RelativeToolTip": "src\\components\\Layout\\Sidebar.css",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAgwGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-14T06:38:21.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TopBar.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Layout\\TopBar.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Layout\\TopBar.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Layout\\TopBar.jsx",
+              "RelativeToolTip": "src\\components\\Layout\\TopBar.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:38:10.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TopBar.css",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Layout\\TopBar.css",
+              "RelativeDocumentMoniker": "src\\components\\Layout\\TopBar.css",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Layout\\TopBar.css",
+              "RelativeToolTip": "src\\components\\Layout\\TopBar.css",
+              "ViewState": "AgIAADcAAAAAAAAAAAAgwFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-14T06:37:58.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Layout.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Layout\\Layout.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Layout\\Layout.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Layout\\Layout.jsx",
+              "RelativeToolTip": "src\\components\\Layout\\Layout.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:37:40.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dashboard.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\Dashboard.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\Scolarite\\Dashboard.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\Dashboard.jsx",
+              "RelativeToolTip": "src\\pages\\Scolarite\\Dashboard.jsx",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAmwHQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:32:17.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dashboard.css",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\styles\\Dashboard.css",
+              "RelativeDocumentMoniker": "src\\pages\\Scolarite\\styles\\Dashboard.css",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\styles\\Dashboard.css",
+              "RelativeToolTip": "src\\pages\\Scolarite\\styles\\Dashboard.css",
+              "ViewState": "AgIAABUAAAAAAAAAAAAgwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-14T06:30:54.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.css",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Auth\\Login.css",
+              "RelativeDocumentMoniker": "src\\pages\\Auth\\Login.css",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Auth\\Login.css",
+              "RelativeToolTip": "src\\pages\\Auth\\Login.css",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwDoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-14T06:33:27.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Auth\\Login.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\Auth\\Login.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Auth\\Login.jsx",
+              "RelativeToolTip": "src\\pages\\Auth\\Login.jsx",
+              "ViewState": "AgIAADQAAAAAAAAAAAAmwFQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:33:35.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.js",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\App.js",
+              "RelativeDocumentMoniker": "src\\App.js",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\App.js",
+              "RelativeToolTip": "src\\App.js",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAiwC8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-14T06:42:10.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "index.css",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\index.css",
+              "RelativeDocumentMoniker": "src\\index.css",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\index.css",
+              "RelativeToolTip": "src\\index.css",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-14T06:41:50.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "index.js",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\index.js",
+              "RelativeDocumentMoniker": "src\\index.js",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\index.js",
+              "RelativeToolTip": "src\\index.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-14T06:41:42.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "index.html",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\public\\index.html",
+              "RelativeDocumentMoniker": "public\\index.html",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\public\\index.html",
+              "RelativeToolTip": "public\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-05-14T06:40:17.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Footer.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Layout\\Footer.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Layout\\Footer.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Layout\\Footer.jsx",
+              "RelativeToolTip": "src\\components\\Layout\\Footer.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:37:49.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthContext.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\context\\AuthContext.jsx",
+              "RelativeDocumentMoniker": "src\\context\\AuthContext.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\context\\AuthContext.jsx",
+              "RelativeToolTip": "src\\context\\AuthContext.jsx",
+              "ViewState": "AgIAABgAAAAAAAAAAAAiwDgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:26:43.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StatCard.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Common\\StatCard.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Common\\StatCard.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Common\\StatCard.jsx",
+              "RelativeToolTip": "src\\components\\Common\\StatCard.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:37:19.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ChartCard.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Common\\ChartCard.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Common\\ChartCard.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Common\\ChartCard.jsx",
+              "RelativeToolTip": "src\\components\\Common\\ChartCard.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:37:08.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DataTable.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Common\\DataTable.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Common\\DataTable.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Common\\DataTable.jsx",
+              "RelativeToolTip": "src\\components\\Common\\DataTable.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:37:00.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoadingSpinner.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Common\\LoadingSpinner.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Common\\LoadingSpinner.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Common\\LoadingSpinner.jsx",
+              "RelativeToolTip": "src\\components\\Common\\LoadingSpinner.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:36:44.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ErrorAlert.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Common\\ErrorAlert.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Common\\ErrorAlert.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Common\\ErrorAlert.jsx",
+              "RelativeToolTip": "src\\components\\Common\\ErrorAlert.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:36:36.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SalleForm.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Forms\\SalleForm.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Forms\\SalleForm.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Forms\\SalleForm.jsx",
+              "RelativeToolTip": "src\\components\\Forms\\SalleForm.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:36:18.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EnseignantForm.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Forms\\EnseignantForm.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Forms\\EnseignantForm.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Forms\\EnseignantForm.jsx",
+              "RelativeToolTip": "src\\components\\Forms\\EnseignantForm.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:36:09.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GroupeForm.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Forms\\GroupeForm.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Forms\\GroupeForm.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Forms\\GroupeForm.jsx",
+              "RelativeToolTip": "src\\components\\Forms\\GroupeForm.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:36:00.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MatiereForm.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Forms\\MatiereForm.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Forms\\MatiereForm.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Forms\\MatiereForm.jsx",
+              "RelativeToolTip": "src\\components\\Forms\\MatiereForm.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:35:50.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EmploiForm.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Forms\\EmploiForm.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Forms\\EmploiForm.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Forms\\EmploiForm.jsx",
+              "RelativeToolTip": "src\\components\\Forms\\EmploiForm.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:35:41.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MonthlyChart.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Charts\\MonthlyChart.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Charts\\MonthlyChart.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Charts\\MonthlyChart.jsx",
+              "RelativeToolTip": "src\\components\\Charts\\MonthlyChart.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:35:30.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DailyChart.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Charts\\DailyChart.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Charts\\DailyChart.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Charts\\DailyChart.jsx",
+              "RelativeToolTip": "src\\components\\Charts\\DailyChart.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:35:21.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "RepartitionChart.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Charts\\RepartitionChart.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Charts\\RepartitionChart.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\components\\Charts\\RepartitionChart.jsx",
+              "RelativeToolTip": "src\\components\\Charts\\RepartitionChart.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:35:11.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "GererSalles.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\GererSalles.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\Scolarite\\GererSalles.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\GererSalles.jsx",
+              "RelativeToolTip": "src\\pages\\Scolarite\\GererSalles.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:32:07.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "GererEnseignants.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\GererEnseignants.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\Scolarite\\GererEnseignants.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\GererEnseignants.jsx",
+              "RelativeToolTip": "src\\pages\\Scolarite\\GererEnseignants.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:31:55.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "GererGroupes.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\GererGroupes.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\Scolarite\\GererGroupes.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\GererGroupes.jsx",
+              "RelativeToolTip": "src\\pages\\Scolarite\\GererGroupes.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:31:41.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "GererMatieres.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\GererMatieres.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\Scolarite\\GererMatieres.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\GererMatieres.jsx",
+              "RelativeToolTip": "src\\pages\\Scolarite\\GererMatieres.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:31:28.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "GererEmploi.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\GererEmploi.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\Scolarite\\GererEmploi.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\GererEmploi.jsx",
+              "RelativeToolTip": "src\\pages\\Scolarite\\GererEmploi.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:31:17.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Gestion.css",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\styles\\Gestion.css",
+              "RelativeDocumentMoniker": "src\\pages\\Scolarite\\styles\\Gestion.css",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Scolarite\\styles\\Gestion.css",
+              "RelativeToolTip": "src\\pages\\Scolarite\\styles\\Gestion.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-14T06:31:06.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Accueil.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Etudiant\\Accueil.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\Etudiant\\Accueil.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Etudiant\\Accueil.jsx",
+              "RelativeToolTip": "src\\pages\\Etudiant\\Accueil.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:30:11.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "VoirEmploi.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Etudiant\\VoirEmploi.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\Etudiant\\VoirEmploi.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Etudiant\\VoirEmploi.jsx",
+              "RelativeToolTip": "src\\pages\\Etudiant\\VoirEmploi.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:30:01.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "EmploiEtudiant.css",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Etudiant\\styles\\EmploiEtudiant.css",
+              "RelativeDocumentMoniker": "src\\pages\\Etudiant\\styles\\EmploiEtudiant.css",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Etudiant\\styles\\EmploiEtudiant.css",
+              "RelativeToolTip": "src\\pages\\Etudiant\\styles\\EmploiEtudiant.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-14T06:29:52.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Dashboard.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Enseignant\\Dashboard.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\Enseignant\\Dashboard.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Enseignant\\Dashboard.jsx",
+              "RelativeToolTip": "src\\pages\\Enseignant\\Dashboard.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:29:39.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "GererDisponibilites.jsx",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Enseignant\\GererDisponibilites.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\Enseignant\\GererDisponibilites.jsx",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Enseignant\\GererDisponibilites.jsx",
+              "RelativeToolTip": "src\\pages\\Enseignant\\GererDisponibilites.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-14T06:29:28.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Enseignant.css",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Enseignant\\styles\\Enseignant.css",
+              "RelativeDocumentMoniker": "src\\pages\\Enseignant\\styles\\Enseignant.css",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\pages\\Enseignant\\styles\\Enseignant.css",
+              "RelativeToolTip": "src\\pages\\Enseignant\\styles\\Enseignant.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-14T06:29:17.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "api.js",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\api.js",
+              "RelativeDocumentMoniker": "src\\services\\api.js",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\api.js",
+              "RelativeToolTip": "src\\services\\api.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-14T06:28:34.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "authService.js",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\authService.js",
+              "RelativeDocumentMoniker": "src\\services\\authService.js",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\authService.js",
+              "RelativeToolTip": "src\\services\\authService.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-14T06:28:25.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "salleService.js",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\salleService.js",
+              "RelativeDocumentMoniker": "src\\services\\salleService.js",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\salleService.js",
+              "RelativeToolTip": "src\\services\\salleService.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-14T06:28:16.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "enseignantService.js",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\enseignantService.js",
+              "RelativeDocumentMoniker": "src\\services\\enseignantService.js",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\enseignantService.js",
+              "RelativeToolTip": "src\\services\\enseignantService.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-14T06:28:07.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "groupeService.js",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\groupeService.js",
+              "RelativeDocumentMoniker": "src\\services\\groupeService.js",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\groupeService.js",
+              "RelativeToolTip": "src\\services\\groupeService.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-14T06:27:58.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "matiereService.js",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\matiereService.js",
+              "RelativeDocumentMoniker": "src\\services\\matiereService.js",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\matiereService.js",
+              "RelativeToolTip": "src\\services\\matiereService.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-14T06:27:47.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "emploiService.js",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\emploiService.js",
+              "RelativeDocumentMoniker": "src\\services\\emploiService.js",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\emploiService.js",
+              "RelativeToolTip": "src\\services\\emploiService.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-14T06:27:38.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "indisponibiliteService.js",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\indisponibiliteService.js",
+              "RelativeDocumentMoniker": "src\\services\\indisponibiliteService.js",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\services\\indisponibiliteService.js",
+              "RelativeToolTip": "src\\services\\indisponibiliteService.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-14T06:27:28.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "useAuth.js",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\hooks\\useAuth.js",
+              "RelativeDocumentMoniker": "src\\hooks\\useAuth.js",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\hooks\\useAuth.js",
+              "RelativeToolTip": "src\\hooks\\useAuth.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-14T06:27:14.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "useFetch.js",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\hooks\\useFetch.js",
+              "RelativeDocumentMoniker": "src\\hooks\\useFetch.js",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\hooks\\useFetch.js",
+              "RelativeToolTip": "src\\hooks\\useFetch.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-14T06:27:03.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "useNotification.js",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\hooks\\useNotification.js",
+              "RelativeDocumentMoniker": "src\\hooks\\useNotification.js",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\hooks\\useNotification.js",
+              "RelativeToolTip": "src\\hooks\\useNotification.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-14T06:26:54.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "formatters.js",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\utils\\formatters.js",
+              "RelativeDocumentMoniker": "src\\utils\\formatters.js",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\utils\\formatters.js",
+              "RelativeToolTip": "src\\utils\\formatters.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-14T06:26:16.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "helpers.js",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\utils\\helpers.js",
+              "RelativeDocumentMoniker": "src\\utils\\helpers.js",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\utils\\helpers.js",
+              "RelativeToolTip": "src\\utils\\helpers.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-14T06:26:06.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "constants.js",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\utils\\constants.js",
+              "RelativeDocumentMoniker": "src\\utils\\constants.js",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\utils\\constants.js",
+              "RelativeToolTip": "src\\utils\\constants.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-14T06:25:53.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": ".env",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\.env",
+              "RelativeDocumentMoniker": ".env",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\.env",
+              "RelativeToolTip": ".env",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-14T06:25:28.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "theme.css",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\assets\\styles\\theme.css",
+              "RelativeDocumentMoniker": "src\\assets\\styles\\theme.css",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\assets\\styles\\theme.css",
+              "RelativeToolTip": "src\\assets\\styles\\theme.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-14T06:20:37.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "global.css",
+              "DocumentMoniker": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\assets\\styles\\global.css",
+              "RelativeDocumentMoniker": "src\\assets\\styles\\global.css",
+              "ToolTip": "E:\\Le\u00E7ons DA2I L3\\ASP NET Dr Brice\\emit-gestion-edt-react\\src\\assets\\styles\\global.css",
+              "RelativeToolTip": "src\\assets\\styles\\global.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-14T06:20:18.331Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

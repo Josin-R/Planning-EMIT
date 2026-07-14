@@ -1,0 +1,50 @@
+/* Variables CSS */
+:root {
+    /* Couleurs principales */
+    --primary-color: #4361ee;
+    --primary-dark: #3a0ca3;
+    --primary-light: #6c8cff;
+    --secondary-color: #4caf50;
+    --danger-color: #f44336;
+    --warning-color: #ff9800;
+    --info-color: #00bcd4;
+    
+    /* Couleurs de fond */
+    --bg-dark: #1a1a2e;
+    --bg-darker: #0f0f1a;
+    --bg-light: #f5f7fa;
+    --bg-white: #ffffff;
+    
+    /* Couleurs de texte */
+    --text-dark: #2d3748;
+    --text-gray: #718096;
+    --text-light: #a0a0b0;
+    --text-white: #ffffff;
+    
+    /* Bordures */
+    --border-color: #e2e8f0;
+    --border-dark: #2a2a3a;
+    
+    /* Ombres */
+    --shadow-sm: 0 2px 8px rgba(0,0,0,0.05);
+    --shadow-md: 0 4px 15px rgba(0,0,0,0.1);
+    --shadow-lg: 0 8px 25px rgba(0,0,0,0.15);
+    
+    /* Espacements */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 12px;
+    --spacing-lg: 20px;
+    --spacing-xl: 30px;
+    
+    /* Border radius */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 20px;
+    
+    /* Transitions */
+    --transition-fast: 0.2s;
+    --transition-normal: 0.3s;
+    --transition-slow: 0.5s;
+}
